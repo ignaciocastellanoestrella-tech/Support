@@ -55,13 +55,9 @@ CONTENT = {
         "widgets": [
             "<strong>iOS:</strong> los widgets se actualizan según el sistema; usa el botón de refresco del widget o abre la app para forzar una actualización.",
             "<strong>Android:</strong> desactiva restricciones de batería para WXStation Connect; algunos fabricantes limitan el trabajo en segundo plano.",
-            "Quita y vuelve a añadir el widget tras cambiar estación o API key.",
         ],
         "pro_q": "WXStation Pro (compra única)",
-        "pro_intro": (
-            "WXStation Pro es una <strong>compra única</strong> (sin suscripción). Añadir varias estaciones meteorológicas "
-            "es <strong>gratis para todos</strong> — no necesitas Pro para guardar ni cambiar de estación."
-        ),
+        "pro_intro": "WXStation Pro es una <strong>compra única</strong> (sin suscripción).",
         "pro_unlocks": "Pro desbloquea:",
         "pro_features": [
             "<strong>Temas exclusivos</strong> de la app (esquemas de color Pro claro y oscuro)",
@@ -111,13 +107,9 @@ CONTENT = {
         "widgets": [
             "<strong>iOS:</strong> widgets refresh on a schedule controlled by the system; use the refresh button on the widget or open the app to force an update.",
             "<strong>Android:</strong> disable battery restrictions for WXStation Connect; some manufacturers limit background work.",
-            "Remove and re-add the widget after changing station or API key.",
         ],
         "pro_q": "WXStation Pro (one-time purchase)",
-        "pro_intro": (
-            "WXStation Pro is a <strong>one-time purchase</strong> (no subscription). Adding multiple weather stations is "
-            "<strong>free for everyone</strong> — you do not need Pro to save or switch between stations."
-        ),
+        "pro_intro": "WXStation Pro is a <strong>one-time purchase</strong> (no subscription).",
         "pro_unlocks": "Pro unlocks:",
         "pro_features": [
             "<strong>Exclusive app themes</strong> (light and dark Pro colour schemes)",
@@ -165,10 +157,9 @@ CONTENT = {
         "widgets": [
             "<strong>iOS:</strong> widgety se obnovují podle plánu systému; použijte tlačítko obnovení na widgetu nebo otevřete aplikaci.",
             "<strong>Android:</strong> vypněte omezení baterie pro WXStation Connect; někteří výrobci omezují práci na pozadí.",
-            "Po změně stanice nebo API klíče widget odeberte a znovu přidejte.",
         ],
         "pro_q": "WXStation Pro (jednorázový nákup)",
-        "pro_intro": "WXStation Pro je <strong>jednorázový nákup</strong> (bez předplatného). Přidání více stanic je <strong>zdarma pro všechny</strong> — Pro nepotřebujete pro ukládání ani přepínání stanic.",
+        "pro_intro": "WXStation Pro je <strong>jednorázový nákup</strong> (bez předplatného).",
         "pro_unlocks": "Pro odemkne:",
         "pro_features": [
             "<strong>Exkluzivní motivy</strong> aplikace (světlé a tmavé Pro schéma)",
@@ -215,10 +206,9 @@ CONTENT = {
         "widgets": [
             "<strong>iOS:</strong> widgets opdateres efter systemets plan; brug opdateringsknappen på widgetten eller åbn appen.",
             "<strong>Android:</strong> deaktiver batteribegrænsninger for WXStation Connect; nogle producenter begrænser baggrundsarbejde.",
-            "Fjern og tilføj widgetten igen efter ændring af station eller API-nøgle.",
         ],
         "pro_q": "WXStation Pro (engangskøb)",
-        "pro_intro": "WXStation Pro er et <strong>engangskøb</strong> (intet abonnement). At tilføje flere stationer er <strong>gratis for alle</strong> — du behøver ikke Pro for at gemme eller skifte station.",
+        "pro_intro": "WXStation Pro er et <strong>engangskøb</strong> (intet abonnement).",
         "pro_unlocks": "Pro låser op for:",
         "pro_features": [
             "<strong>Eksklusive app-temaer</strong> (lyse og mørke Pro-farveskemaer)",
@@ -265,10 +255,9 @@ CONTENT = {
         "widgets": [
             "<strong>iOS:</strong> Widgets aktualisieren sich nach Systemplan; nutzen Sie die Aktualisierungstaste am Widget oder öffnen Sie die App.",
             "<strong>Android:</strong> Deaktivieren Sie Akku-Beschränkungen für WXStation Connect; manche Hersteller limitieren Hintergrundarbeit.",
-            "Entfernen und fügen Sie das Widget nach Stations- oder API-Änderung erneut hinzu.",
         ],
         "pro_q": "WXStation Pro (Einmalkauf)",
-        "pro_intro": "WXStation Pro ist ein <strong>Einmalkauf</strong> (kein Abo). Mehrere Stationen hinzuzufügen ist <strong>für alle kostenlos</strong> — Pro ist nicht nötig zum Speichern oder Wechseln von Stationen.",
+        "pro_intro": "WXStation Pro ist ein <strong>Einmalkauf</strong> (kein Abo).",
         "pro_unlocks": "Pro schaltet frei:",
         "pro_features": [
             "<strong>Exklusive App-Designs</strong> (helle und dunkle Pro-Farbschemata)",
@@ -316,10 +305,9 @@ CONTENT = {
         "widgets": [
             "<strong>iOS :</strong> les widgets se rafraîchissent selon le système ; utilisez le bouton d'actualisation du widget ou ouvrez l'app.",
             "<strong>Android :</strong> désactivez les restrictions de batterie pour WXStation Connect ; certains fabricants limitent l'arrière-plan.",
-            "Retirez et rajoutez le widget après un changement de station ou de clé API.",
         ],
         "pro_q": "WXStation Pro (achat unique)",
-        "pro_intro": "WXStation Pro est un <strong>achat unique</strong> (sans abonnement). Ajouter plusieurs stations est <strong>gratuit pour tous</strong> — Pro n'est pas requis pour enregistrer ou changer de station.",
+        "pro_intro": "WXStation Pro est un <strong>achat unique</strong> (sans abonnement).",
         "pro_unlocks": "Pro débloque :",
         "pro_features": [
             "<strong>Thèmes exclusifs</strong> de l'app (schémas de couleurs Pro clair et sombre)",
@@ -366,10 +354,9 @@ CONTENT = {
         "widgets": [
             "<strong>iOS:</strong> i widget si aggiornano secondo il sistema; usa il pulsante di aggiornamento sul widget o apri l'app.",
             "<strong>Android:</strong> disattiva le restrizioni batteria per WXStation Connect; alcuni produttori limitano il lavoro in background.",
-            "Rimuovi e aggiungi di nuovo il widget dopo aver cambiato stazione o chiave API.",
         ],
         "pro_q": "WXStation Pro (acquisto una tantum)",
-        "pro_intro": "WXStation Pro è un <strong>acquisto una tantum</strong> (nessun abbonamento). Aggiungere più stazioni è <strong>gratuito per tutti</strong> — non serve Pro per salvare o cambiare stazione.",
+        "pro_intro": "WXStation Pro è un <strong>acquisto una tantum</strong> (nessun abbonamento).",
         "pro_unlocks": "Pro sblocca:",
         "pro_features": [
             "<strong>Temi esclusivi</strong> dell'app (schemi colore Pro chiaro e scuro)",
@@ -416,10 +403,9 @@ CONTENT = {
         "widgets": [
             "<strong>iOS:</strong> widgeter oppdateres etter systemets plan; bruk oppdateringsknappen på widgeten eller åpne appen.",
             "<strong>Android:</strong> deaktiver batteribegrensninger for WXStation Connect; noen produsenter begrenser bakgrunnsarbeid.",
-            "Fjern og legg til widgeten på nytt etter endring av stasjon eller API-nøkkel.",
         ],
         "pro_q": "WXStation Pro (engangskjøp)",
-        "pro_intro": "WXStation Pro er et <strong>engangskjøp</strong> (ikke abonnement). Å legge til flere stasjoner er <strong>gratis for alle</strong> — du trenger ikke Pro for å lagre eller bytte stasjon.",
+        "pro_intro": "WXStation Pro er et <strong>engangskjøp</strong> (ikke abonnement).",
         "pro_unlocks": "Pro låser opp:",
         "pro_features": [
             "<strong>Eksklusive app-temaer</strong> (lyse og mørke Pro-fargeskjemaer)",
@@ -466,10 +452,9 @@ CONTENT = {
         "widgets": [
             "<strong>iOS:</strong> widgets vernieuwen volgens het systeem; gebruik de vernieuwknop op de widget of open de app.",
             "<strong>Android:</strong> schakel batterijbeperkingen uit voor WXStation Connect; sommige fabrikanten beperken achtergrondwerk.",
-            "Verwijder en voeg de widget opnieuw toe na wijziging van station of API-sleutel.",
         ],
         "pro_q": "WXStation Pro (eenmalige aankoop)",
-        "pro_intro": "WXStation Pro is een <strong>eenmalige aankoop</strong> (geen abonnement). Meerdere stations toevoegen is <strong>gratis voor iedereen</strong> — Pro is niet nodig om stations op te slaan of te wisselen.",
+        "pro_intro": "WXStation Pro is een <strong>eenmalige aankoop</strong> (geen abonnement).",
         "pro_unlocks": "Pro ontgrendelt:",
         "pro_features": [
             "<strong>Exclusieve app-thema's</strong> (lichte en donkere Pro-kleurenschema's)",
@@ -516,10 +501,9 @@ CONTENT = {
         "widgets": [
             "<strong>iOS:</strong> widżety odświeżają się według harmonogramu systemu; użyj przycisku odświeżania na widżecie lub otwórz aplikację.",
             "<strong>Android:</strong> wyłącz ograniczenia baterii dla WXStation Connect; niektórzy producenci ograniczają pracę w tle.",
-            "Usuń i dodaj widżet ponownie po zmianie stacji lub klucza API.",
         ],
         "pro_q": "WXStation Pro (jednorazowy zakup)",
-        "pro_intro": "WXStation Pro to <strong>jednorazowy zakup</strong> (bez subskrypcji). Dodawanie wielu stacji jest <strong>bezpłatne dla wszystkich</strong> — Pro nie jest potrzebne do zapisywania ani przełączania stacji.",
+        "pro_intro": "WXStation Pro to <strong>jednorazowy zakup</strong> (bez subskrypcji).",
         "pro_unlocks": "Pro odblokowuje:",
         "pro_features": [
             "<strong>Ekskluzywne motywy</strong> aplikacji (jasne i ciemne schematy Pro)",
@@ -566,10 +550,9 @@ CONTENT = {
         "widgets": [
             "<strong>iOS:</strong> os widgets atualizam-se conforme o sistema; use o botão de atualização no widget ou abra a app.",
             "<strong>Android:</strong> desative restrições de bateria para WXStation Connect; alguns fabricantes limitam o trabalho em segundo plano.",
-            "Remova e volte a adicionar o widget após alterar estação ou chave API.",
         ],
         "pro_q": "WXStation Pro (compra única)",
-        "pro_intro": "WXStation Pro é uma <strong>compra única</strong> (sem subscrição). Adicionar várias estações é <strong>gratuito para todos</strong> — não precisa de Pro para guardar ou mudar de estação.",
+        "pro_intro": "WXStation Pro é uma <strong>compra única</strong> (sem subscrição).",
         "pro_unlocks": "O Pro desbloqueia:",
         "pro_features": [
             "<strong>Temas exclusivos</strong> da app (esquemas de cor Pro claro e escuro)",
@@ -616,10 +599,9 @@ CONTENT = {
         "widgets": [
             "<strong>iOS:</strong> widgetar uppdateras enligt systemets schema; använd uppdateringsknappen på widgeten eller öppna appen.",
             "<strong>Android:</strong> inaktivera batteribegränsningar för WXStation Connect; vissa tillverkare begränsar bakgrundsarbete.",
-            "Ta bort och lägg till widgeten igen efter byte av station eller API-nyckel.",
         ],
         "pro_q": "WXStation Pro (engångsköp)",
-        "pro_intro": "WXStation Pro är ett <strong>engångsköp</strong> (ingen prenumeration). Att lägga till flera stationer är <strong>gratis för alla</strong> — du behöver inte Pro för att spara eller byta station.",
+        "pro_intro": "WXStation Pro är ett <strong>engångsköp</strong> (ingen prenumeration).",
         "pro_unlocks": "Pro låser upp:",
         "pro_features": [
             "<strong>Exklusiva app-teman</strong> (ljusa och mörka Pro-färgscheman)",
@@ -666,10 +648,9 @@ CONTENT = {
         "widgets": [
             "<strong>iOS:</strong> widget'lar sistem planına göre yenilenir; widget'taki yenile düğmesini kullanın veya uygulamayı açın.",
             "<strong>Android:</strong> WXStation Connect için pil kısıtlamalarını devre dışı bırakın; bazı üreticiler arka plan çalışmasını sınırlar.",
-            "İstasyon veya API anahtarı değiştirdikten sonra widget'ı kaldırıp yeniden ekleyin.",
         ],
         "pro_q": "WXStation Pro (tek seferlik satın alma)",
-        "pro_intro": "WXStation Pro <strong>tek seferlik bir satın almadır</strong> (abonelik yok). Birden fazla istasyon eklemek <strong>herkes için ücretsizdir</strong> — istasyon kaydetmek veya değiştirmek için Pro gerekmez.",
+        "pro_intro": "WXStation Pro <strong>tek seferlik bir satın almadır</strong> (abonelik yok).",
         "pro_unlocks": "Pro şunları açar:",
         "pro_features": [
             "<strong>Özel uygulama temaları</strong> (açık ve koyu Pro renk şemaları)",
