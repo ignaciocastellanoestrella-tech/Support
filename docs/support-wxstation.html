@@ -185,7 +185,7 @@
   </header>
 
   <main>
-    <span class="small">Last update: 2026-12-15</span>
+    <span class="small">Last update: 2026-12-27</span>
 
     <div class="contact-box">
       <p><strong>Need help?</strong> Contact us by email. We usually reply within a few business days.</p>
@@ -220,7 +220,7 @@
 
     <!-- ═══════════════════ es-ES ═══════════════════ -->
     <h2 id="es-ES">Soporte (es-ES)</h2>
-    <div class="card">WXStation Connect es una app para Android e iOS (iPhone e iPad) para consultar estaciones meteorológicas personales de Weather Underground (PWS): datos en tiempo real, mapa interactivo para descubrir estaciones, histórico completo e informes PDF, gráficas interactivas, previsión por horas y hasta 10 días (MET Norway, NOAA/NWS en EE. UU. con alertas oficiales y Weather Underground), calidad del aire y polen, fase lunar y eclipses solares/lunares, Modo Consola dedicado, pantalla Actual personalizable, widgets de pantalla de inicio, unidades personalizables y 22 idiomas. Desarrollada por <strong>Castellano Software</strong>; no está afiliada, respaldada ni patrocinada por Weather Underground / The Weather Company, MET Norway, NOAA / NWS, Open-Meteo ni OPALE · IMCCE.</div>
+    <div class="card">WXStation Connect es una app para Android e iOS (iPhone e iPad) para consultar estaciones meteorológicas personales de Weather Underground (PWS) y Ecowitt (Froggit, Sainlogic, Fine Offset): datos en tiempo real, mapa interactivo para descubrir estaciones, histórico completo e informes PDF, gráficas interactivas, previsión por horas y hasta 10 días (MET Norway, NOAA/NWS en EE. UU. con alertas oficiales y Weather Underground), calidad del aire y polen, fase lunar y eclipses solares/lunares, Modo Consola dedicado, pantalla Actual personalizable, widgets de pantalla de inicio, unidades personalizables y 22 idiomas. Desarrollada por <strong>Castellano Software</strong>; no está afiliada, respaldada ni patrocinada por Weather Underground / The Weather Company, MET Norway, NOAA / NWS, Open-Meteo ni OPALE · IMCCE, Ecowitt / Fine Offset.</div>
     <h3>Contacto</h3>
     <p>Email: <a href="mailto:castellanosoftware@outlook.com">castellanosoftware@outlook.com</a></p>
     <p>Indica modelo del dispositivo, versión del sistema (iOS / Android), versión de la app y una descripción breve del problema. Las capturas de pantalla ayudan.</p>
@@ -241,6 +241,14 @@
       <li><strong>iOS:</strong> los widgets se actualizan según el sistema; usa el botón de refresco del widget o abre la app para forzar una actualización.</li>
       <li><strong>Android:</strong> activa la actualización en segundo plano y desactiva restricciones de batería para WXStation Connect; algunos fabricantes limitan el trabajo en segundo plano.</li>
     </ul>
+    <h3>¿Cómo añado estaciones Ecowitt, Froggit, Sainlogic o Fine Offset?</h3>
+    <p>Obtén tu <strong>Application Key</strong> y tu <strong>API Key</strong> en <strong>ecowitt.net → Member Center → API Key</strong> (<a href="https://ignaciocastellanoestrella-tech.github.io/manual-api-key/#ecowitt" target="_blank" rel="noopener">guía Ecowitt paso a paso</a>). Pégalas en WXStation Connect y pulsa <strong>Buscar mis estaciones</strong> para detectarlas automáticamente en un toque (también existe la opción manual por MAC / IMEI si la necesitas).</p>
+    <h3>¿Por qué Ecowitt pide indicar la ubicación de la estación?</h3>
+    <p>La API en tiempo real de Ecowitt no envía coordenadas GPS. Necesitamos la ubicación para calcular con precisión los iconos del tiempo, la previsión, la calidad del aire, el amanecer/atardecer, las fases lunares y los eclipses. Puedes confirmarla o elegirla en el mapa al añadir la estación o desde sus ajustes.</p>
+    <h3>Sensores adicionales de Ecowitt e intervalos de actualización</h3>
+    <p>WXStation Connect lee sensores adicionales compatibles de tu consola Ecowitt: CO₂/PM2.5/PM10 interior, <strong>WH41/WH43</strong> (PM2.5 local frente al AQI de Open-Meteo), rayos <strong>WH57</strong>, humedad de suelo <strong>WH51/WH52</strong>, canales extra <strong>WH31/WN34/WN35</strong> y fugas de agua <strong>WH55</strong>. El intervalo de actualización de Ecowitt es de <strong>1–2 min</strong> (frente al mínimo de 5 min en Weather Underground).</p>
+    <h3>He restaurado una copia de seguridad: ¿por qué debo volver a introducir las claves?</h3>
+    <p>Con el almacenamiento cifrado de <strong>Nivel de Seguridad 2</strong> (Android Keystore AES-256-GCM e iOS Keychain + CryptoKit AES-GCM), las API keys, las Application Keys y las credenciales de los widgets se cifran en el propio dispositivo y se excluyen de las copias en la nube. Las instalaciones existentes migran silenciosamente; si cambias de móvil o restauras un backup, vuelve a introducir tus credenciales una vez.</p>
     <h3>WXStation Pro (compra única)</h3>
     <p>WXStation Pro es una <strong>compra única</strong> vitalicia (sin suscripción). Pro desbloquea:</p>
     <ul>
@@ -261,6 +269,7 @@
       <li><a href="https://ignaciocastellanoestrella-tech.github.io/Privacy-Policy/privacy-policy-weather-station.html" target="_blank" rel="noopener">Política de Privacidad</a></li>
       <li><a href="https://ignaciocastellanoestrella-tech.github.io/manual-api-key/" target="_blank" rel="noopener">Guía de configuración de API key</a></li>
       <li><a href="https://www.wunderground.com/" target="_blank" rel="noopener">Weather Underground</a></li>
+      <li><a href="https://www.ecowitt.net/" target="_blank" rel="noopener">Ecowitt</a></li>
       <li><a href="https://www.met.no/" target="_blank" rel="noopener">MET Norway</a></li>
       <li><a href="https://www.weather.gov/" target="_blank" rel="noopener">NOAA / National Weather Service</a></li>
       <li><a href="https://www.facebook.com/share/g/1DuundsTd5/" target="_blank" rel="noopener">Comunidad de usuarios en Facebook</a></li>
@@ -268,7 +277,7 @@
 
     <!-- ═══════════════════ en-US ═══════════════════ -->
     <h2 id="en-US">Support (en-US)</h2>
-    <div class="card">WXStation Connect is an Android and iOS (iPhone &amp; iPad) app for Weather Underground personal weather stations (PWS): real-time readings, an interactive Station Discovery Map, full history &amp; PDF reports, interactive charts, hourly &amp; 10-day forecasts (MET Norway, NOAA/NWS in the US with official active alerts, and Weather Underground), air quality &amp; pollen, moon phase &amp; solar/lunar eclipses, dedicated Console Mode, customizable Current dashboard, home-screen widgets, customizable units, and 22 languages. Developed by <strong>Castellano Software</strong>; independent and not affiliated with, endorsed by, or sponsored by Weather Underground / The Weather Company, MET Norway, NOAA / NWS, Open-Meteo, or OPALE · IMCCE.</div>
+    <div class="card">WXStation Connect is an Android and iOS (iPhone &amp; iPad) app for Weather Underground (PWS) and Ecowitt (Froggit, Sainlogic, Fine Offset) personal weather stations: real-time readings, an interactive Station Discovery Map, full history &amp; PDF reports, interactive charts, hourly &amp; 10-day forecasts (MET Norway, NOAA/NWS in the US with official active alerts, and Weather Underground), air quality &amp; pollen, moon phase &amp; solar/lunar eclipses, dedicated Console Mode, customizable Current dashboard, home-screen widgets, customizable units, and 22 languages. Developed by <strong>Castellano Software</strong>; independent and not affiliated with, endorsed by, or sponsored by Weather Underground / The Weather Company, MET Norway, NOAA / NWS, Open-Meteo, or OPALE · IMCCE, Ecowitt / Fine Offset.</div>
     <h3>Contact</h3>
     <p>Email: <a href="mailto:castellanosoftware@outlook.com">castellanosoftware@outlook.com</a></p>
     <p>Please include your device model, OS version (iOS / Android), app version, and a short description of the issue. Screenshots help.</p>
@@ -289,6 +298,14 @@
       <li><strong>iOS:</strong> widgets refresh on a schedule controlled by the system; use the refresh button on the widget or open the app to force an update.</li>
       <li><strong>Android:</strong> enable background refresh and disable battery restrictions for WXStation Connect; some manufacturers restrict background tasks.</li>
     </ul>
+    <h3>How do I add Ecowitt, Froggit, Sainlogic, or Fine Offset stations?</h3>
+    <p>Get your <strong>Application Key</strong> and <strong>API Key</strong> from <strong>ecowitt.net → Member Center → API Key</strong> (<a href="https://ignaciocastellanoestrella-tech.github.io/manual-api-key/#ecowitt" target="_blank" rel="noopener">step-by-step Ecowitt guide</a>). Paste both into WXStation Connect and tap <strong>Find my stations</strong> for 1-tap automatic discovery (a manual MAC / IMEI fallback is also available).</p>
+    <h3>Why does Ecowitt require setting a station location?</h3>
+    <p>The Ecowitt real-time API does not include coordinates. Your station location is required for weather icons, forecasts, air quality, sunrise/sunset, moon phases, and eclipses. You can verify or pick it on the map during setup or anytime in station settings.</p>
+    <h3>Ecowitt extra sensors &amp; refresh intervals</h3>
+    <p>WXStation Connect displays extra sensors reported by your Ecowitt console: indoor CO₂/PM2.5/PM10, <strong>WH41/WH43</strong> (local PM2.5 alongside Open-Meteo AQI), <strong>WH57</strong> lightning, <strong>WH51/WH52</strong> soil moisture, <strong>WH31/WN34/WN35</strong> extra channels, and <strong>WH55</strong> water leak sensors. Ecowitt stations refresh every <strong>1–2 min</strong> (compared to the 5 min floor on Weather Underground).</p>
+    <h3>Restoring from a backup: why do I need to re-enter my keys?</h3>
+    <p>With <strong>Security Level 2</strong> encrypted storage (Android Keystore AES-256-GCM and iOS Keychain + CryptoKit AES-GCM), API keys, Application Keys, and widget credentials are encrypted locally on-device and excluded from cloud backups. Existing installs migrate silently; after restoring a backup or switching devices, simply re-enter your credentials once.</p>
     <h3>WXStation Pro (one-time purchase)</h3>
     <p>WXStation Pro is a <strong>one-time lifetime purchase</strong> (no subscription). Pro unlocks:</p>
     <ul>
@@ -309,6 +326,7 @@
       <li><a href="https://ignaciocastellanoestrella-tech.github.io/Privacy-Policy/privacy-policy-weather-station.html" target="_blank" rel="noopener">Privacy Policy</a></li>
       <li><a href="https://ignaciocastellanoestrella-tech.github.io/manual-api-key/" target="_blank" rel="noopener">API key setup guide</a></li>
       <li><a href="https://www.wunderground.com/" target="_blank" rel="noopener">Weather Underground</a></li>
+      <li><a href="https://www.ecowitt.net/" target="_blank" rel="noopener">Ecowitt</a></li>
       <li><a href="https://www.met.no/" target="_blank" rel="noopener">MET Norway</a></li>
       <li><a href="https://www.weather.gov/" target="_blank" rel="noopener">NOAA / National Weather Service</a></li>
       <li><a href="https://www.facebook.com/share/g/1DuundsTd5/" target="_blank" rel="noopener">Facebook User Community</a></li>
@@ -316,7 +334,7 @@
 
     <!-- ═══════════════════ cs-CZ ═══════════════════ -->
     <h2 id="cs-CZ">Podpora (cs-CZ)</h2>
-    <div class="card">WXStation Connect je aplikace pro Android a iOS (iPhone a iPad) pro sledování osobních meteostanic Weather Underground (PWS): aktuální údaje, interaktivní mapa stanic, kompletní historie a export PDF, interaktivní grafy, hodinová a 10denní předpověď (MET Norway, NOAA/NWS v USA s oficiálními výstrahami a Weather Underground), kvalita ovzduší a pyl, fáze Měsíce a zatmění Slunce/Měsíce, vyhrazený Režim konzole, přizpůsobitelná obrazovka Aktuální, widgety na plochu, vlastní jednotky a 22 jazyků. Vyvinuto společností <strong>Castellano Software</strong>; aplikace není přidružena ani sponzorována službami Weather Underground / The Weather Company, MET Norway, NOAA / NWS, Open-Meteo ani OPALE · IMCCE.</div>
+    <div class="card">WXStation Connect je aplikace pro Android a iOS (iPhone a iPad) pro sledování osobních meteostanic Weather Underground (PWS) a Ecowitt (Froggit, Sainlogic, Fine Offset): aktuální údaje, interaktivní mapa stanic, kompletní historie a export PDF, interaktivní grafy, hodinová a 10denní předpověď (MET Norway, NOAA/NWS v USA s oficiálními výstrahami a Weather Underground), kvalita ovzduší a pyl, fáze Měsíce a zatmění Slunce/Měsíce, vyhrazený Režim konzole, přizpůsobitelná obrazovka Aktuální, widgety na plochu, vlastní jednotky a 22 jazyků. Vyvinuto společností <strong>Castellano Software</strong>; aplikace není přidružena ani sponzorována službami Weather Underground / The Weather Company, MET Norway, NOAA / NWS, Open-Meteo ani OPALE · IMCCE, Ecowitt / Fine Offset.</div>
     <h3>Kontakt</h3>
     <p>E-mail: <a href="mailto:castellanosoftware@outlook.com">castellanosoftware@outlook.com</a></p>
     <p>Uveďte model zařízení, verzi systému (iOS / Android), verzi aplikace a stručný popis problému. Snímky obrazovky pomohou.</p>
@@ -337,6 +355,14 @@
       <li><strong>iOS:</strong> widgety se obnovují podle rozvrhu systému; použijte tlačítko obnovení na widgetu nebo otevřete aplikaci.</li>
       <li><strong>Android:</strong> povolte obnovování na pozadí a vypněte omezení baterie pro WXStation Connect; někteří výrobci omezují procesy na pozadí.</li>
     </ul>
+    <h3>Jak přidám stanice Ecowitt, Froggit, Sainlogic nebo Fine Offset?</h3>
+    <p>Získejte klíče <strong>Application Key</strong> a <strong>API Key</strong> na <strong>ecowitt.net → Member Center → API Key</strong> (<a href="https://ignaciocastellanoestrella-tech.github.io/manual-api-key/#ecowitt" target="_blank" rel="noopener">návod pro Ecowitt krok za krokem</a>). Oba vložte do WXStation Connect a klepněte na <strong>Najít moje stanice</strong> pro automatické vyhledání jedním klepnutím (k dispozici je i ruční zadání MAC / IMEI).</p>
+    <h3>Proč Ecowitt vyžaduje nastavení polohy stanice?</h3>
+    <p>Rozhraní Ecowitt pro aktuální data neposílá souřadnice. Poloha je nutná pro ikony počasí, předpověď, kvalitu ovzduší, východ/západ slunce, fáze Měsíce a zatmění. Můžete ji ověřit nebo vybrat na mapě při nastavení nebo v nastavení stanice.</p>
+    <h3>Rozšiřující senzory Ecowitt a intervaly aktualizace</h3>
+    <p>WXStation Connect podporuje přídavné senzory vaší konzole Ecowitt: vnitřní CO₂/PM2.5/PM10, <strong>WH41/WH43</strong> (lokální PM2.5 vedle Open-Meteo AQI), blesky <strong>WH57</strong>, vlhkost půdy <strong>WH51/WH52</strong>, extra kanály <strong>WH31/WN34/WN35</strong> a detektory úniku vody <strong>WH55</strong>. Interval obnovení Ecowitt je <strong>1–2 min</strong> (oproti minimu 5 min u Weather Underground).</p>
+    <h3>Obnova ze zálohy: proč musím znovu zadat klíče?</h3>
+    <p>Díky šifrovanému úložišti <strong>Úrovně zabezpečení 2</strong> (Android Keystore AES-256-GCM a iOS Keychain + CryptoKit AES-GCM) jsou API klíče, Application Key a údaje widgetů šifrovány lokálně v zařízení a vyloučeny z cloudových záloh. Stávající instalace se migrují automaticky; po obnově ze zálohy zadejte klíče jednou znovu.</p>
     <h3>WXStation Pro (jednorázový nákup)</h3>
     <p>WXStation Pro je <strong>jednorázový nákup</strong> (bez předplatného). Pro odemyká:</p>
     <ul>
@@ -357,6 +383,7 @@
       <li><a href="https://ignaciocastellanoestrella-tech.github.io/Privacy-Policy/privacy-policy-weather-station.html" target="_blank" rel="noopener">Zásady ochrany osobních údajů</a></li>
       <li><a href="https://ignaciocastellanoestrella-tech.github.io/manual-api-key/" target="_blank" rel="noopener">Průvodce nastavením API klíče</a></li>
       <li><a href="https://www.wunderground.com/" target="_blank" rel="noopener">Weather Underground</a></li>
+      <li><a href="https://www.ecowitt.net/" target="_blank" rel="noopener">Ecowitt</a></li>
       <li><a href="https://www.met.no/" target="_blank" rel="noopener">MET Norway</a></li>
       <li><a href="https://www.weather.gov/" target="_blank" rel="noopener">NOAA / National Weather Service</a></li>
       <li><a href="https://www.facebook.com/share/g/1DuundsTd5/" target="_blank" rel="noopener">Uživatelská komunita na Facebooku</a></li>
@@ -364,7 +391,7 @@
 
     <!-- ═══════════════════ da-DK ═══════════════════ -->
     <h2 id="da-DK">Support (da-DK)</h2>
-    <div class="card">WXStation Connect er en app til Android og iOS (iPhone og iPad) til personlige Weather Underground-vejrstationer (PWS): realtidsdata, interaktivt stationskort, fuld historik og PDF-rapporter, interaktive grafer, time- og 10-dages vejrudsigt (MET Norway, NOAA/NWS i USA med officielle advarsler samt Weather Underground), luftkvalitet og pollen, månefase og sol-/måneformørkelser, dedikeret Konsoltilstand, tilpasselig Nu-skærm, widgets på hjemmeskærmen, valgfrie enheder og 22 sprog. Udviklet af <strong>Castellano Software</strong>; ikke tilknyttet eller sponsoreret af Weather Underground / The Weather Company, MET Norway, NOAA / NWS, Open-Meteo eller OPALE · IMCCE.</div>
+    <div class="card">WXStation Connect er en app til Android og iOS (iPhone og iPad) til personlige vejrstationer fra Weather Underground (PWS) og Ecowitt (Froggit, Sainlogic, Fine Offset): realtidsdata, interaktivt stationskort, fuld historik og PDF-rapporter, interaktive grafer, time- og 10-dages vejrudsigt (MET Norway, NOAA/NWS i USA med officielle advarsler samt Weather Underground), luftkvalitet og pollen, månefase og sol-/måneformørkelser, dedikeret Konsoltilstand, tilpasselig Nu-skærm, widgets på hjemmeskærmen, valgfrie enheder og 22 sprog. Udviklet af <strong>Castellano Software</strong>; ikke tilknyttet eller sponsoreret af Weather Underground / The Weather Company, MET Norway, NOAA / NWS, Open-Meteo eller OPALE · IMCCE, Ecowitt / Fine Offset.</div>
     <h3>Kontakt</h3>
     <p>E-mail: <a href="mailto:castellanosoftware@outlook.com">castellanosoftware@outlook.com</a></p>
     <p>Oplys enhedsmodel, systemversion (iOS / Android), appversion og en kort beskrivelse af problemet. Skærmbilleder hjælper.</p>
@@ -385,6 +412,14 @@
       <li><strong>iOS:</strong> widgets opdateres efter systemets tidsplan; brug widgetens opdateringsknap eller åbn appen for at tvinge en opdatering.</li>
       <li><strong>Android:</strong> tillad baggrundsopdatering og deaktiver batteribegrænsninger for WXStation Connect; nogle producenter begrænser baggrundsopgaver.</li>
     </ul>
+    <h3>Hvordan tilføjer jeg Ecowitt-, Froggit-, Sainlogic- eller Fine Offset-stationer?</h3>
+    <p>Hent din <strong>Application Key</strong> og <strong>API Key</strong> på <strong>ecowitt.net → Member Center → API Key</strong> (<a href="https://ignaciocastellanoestrella-tech.github.io/manual-api-key/#ecowitt" target="_blank" rel="noopener">trin-for-trin-guide til Ecowitt</a>). Indsæt begge i WXStation Connect, og tryk på <strong>Find mine stationer</strong> for automatisk registrering med 1 tryk (manuel MAC / IMEI findes som reserve).</p>
+    <h3>Hvorfor kræver Ecowitt, at jeg angiver stationens placering?</h3>
+    <p>Ecowitts realtids-API indeholder ikke koordinater. Placeringen er nødvendig til vejrikoner, prognose, luftkvalitet, solop-/solnedgang, månefaser og formørkelser. Du kan bekræfte eller vælge den på kortet under opsætningen eller i stationsindstillingerne.</p>
+    <h3>Ekstra Ecowitt-sensorer og opdateringsintervaller</h3>
+    <p>WXStation Connect viser ekstra sensorer fra din Ecowitt-konsol: indendørs CO₂/PM2.5/PM10, <strong>WH41/WH43</strong> (lokal PM2.5 ved siden af Open-Meteo AQI), lyn <strong>WH57</strong>, jordfugtighed <strong>WH51/WH52</strong>, ekstra kanaler <strong>WH31/WN34/WN35</strong> og vandlækage <strong>WH55</strong>. Ecowitt opdateres hvert <strong>1–2 min</strong> (mod minimum 5 min på Weather Underground).</p>
+    <h3>Gendannelse fra sikkerhedskopi: hvorfor skal jeg indtaste nøglerne igen?</h3>
+    <p>Med krypteret lagring på <strong>Sikkerhedsniveau 2</strong> (Android Keystore AES-256-GCM og iOS Keychain + CryptoKit AES-GCM) krypteres API-nøgler, Application Keys og widget-oplysninger lokalt på enheden og udelades fra cloud-backups. Eksisterende installationer migreres automatisk; ved gendannelse af en backup skal du indtaste oplysningerne én gang igen.</p>
     <h3>WXStation Pro (engangsbetaling)</h3>
     <p>WXStation Pro er et <strong>engangskøb</strong> (intet abonnement). Pro låser op for:</p>
     <ul>
@@ -405,6 +440,7 @@
       <li><a href="https://ignaciocastellanoestrella-tech.github.io/Privacy-Policy/privacy-policy-weather-station.html" target="_blank" rel="noopener">Privatlivspolitik</a></li>
       <li><a href="https://ignaciocastellanoestrella-tech.github.io/manual-api-key/" target="_blank" rel="noopener">Guide til API-nøgle</a></li>
       <li><a href="https://www.wunderground.com/" target="_blank" rel="noopener">Weather Underground</a></li>
+      <li><a href="https://www.ecowitt.net/" target="_blank" rel="noopener">Ecowitt</a></li>
       <li><a href="https://www.met.no/" target="_blank" rel="noopener">MET Norway</a></li>
       <li><a href="https://www.weather.gov/" target="_blank" rel="noopener">NOAA / National Weather Service</a></li>
       <li><a href="https://www.facebook.com/share/g/1DuundsTd5/" target="_blank" rel="noopener">Facebook-brugerfællesskab</a></li>
@@ -412,7 +448,7 @@
 
     <!-- ═══════════════════ de-DE ═══════════════════ -->
     <h2 id="de-DE">Support (de-DE)</h2>
-    <div class="card">WXStation Connect ist eine App für Android und iOS (iPhone und iPad) für persönliche Weather-Underground-Wetterstationen (PWS): Echtzeitwerte, interaktive Stationskarte, vollständiger Verlauf mit PDF-Berichten, interaktive Diagramme, stündliche &amp; 10-Tage-Vorhersage (MET Norway, NOAA/NWS in den USA mit offiziellen Warnungen sowie Weather Underground), Luftqualität &amp; Pollen, Mondphase &amp; Sonnen-/Mondfinsternisse, dedizierter Konsolenmodus, anpassbarer Aktuell-Tab, Startbildschirm-Widgets, anpassbare Einheiten und 22 Sprachen. Entwickelt von <strong>Castellano Software</strong>; nicht verbunden mit oder gesponsert von Weather Underground / The Weather Company, MET Norway, NOAA / NWS, Open-Meteo oder OPALE · IMCCE.</div>
+    <div class="card">WXStation Connect ist eine App für Android und iOS (iPhone und iPad) für persönliche Wetterstationen von Weather Underground (PWS) und Ecowitt (Froggit, Sainlogic, Fine Offset): Echtzeitwerte, interaktive Stationskarte, vollständiger Verlauf mit PDF-Berichten, interaktive Diagramme, stündliche &amp; 10-Tage-Vorhersage (MET Norway, NOAA/NWS in den USA mit offiziellen Warnungen sowie Weather Underground), Luftqualität &amp; Pollen, Mondphase &amp; Sonnen-/Mondfinsternisse, dedizierter Konsolenmodus, anpassbarer Aktuell-Tab, Startbildschirm-Widgets, anpassbare Einheiten und 22 Sprachen. Entwickelt von <strong>Castellano Software</strong>; nicht verbunden mit oder gesponsert von Weather Underground / The Weather Company, MET Norway, NOAA / NWS, Open-Meteo oder OPALE · IMCCE, Ecowitt / Fine Offset.</div>
     <h3>Kontakt</h3>
     <p>E-Mail: <a href="mailto:castellanosoftware@outlook.com">castellanosoftware@outlook.com</a></p>
     <p>Bitte geben Sie Gerätemodell, Systemversion (iOS / Android), App-Version und eine kurze Problembeschreibung an. Screenshots helfen sehr.</p>
@@ -433,6 +469,14 @@
       <li><strong>iOS:</strong> Widgets werden vom System nach Zeitplan aktualisiert; nutzen Sie den Aktualisieren-Button auf dem Widget oder öffnen Sie die App.</li>
       <li><strong>Android:</strong> Erlauben Sie Hintergrundaktualisierungen und deaktivieren Sie Akku-Einschränkungen für WXStation Connect.</li>
     </ul>
+    <h3>Wie füge ich Ecowitt-, Froggit-, Sainlogic- oder Fine-Offset-Stationen hinzu?</h3>
+    <p>Hole deinen <strong>Application Key</strong> und <strong>API Key</strong> unter <strong>ecowitt.net → Member Center → API Key</strong> (<a href="https://ignaciocastellanoestrella-tech.github.io/manual-api-key/#ecowitt" target="_blank" rel="noopener">Schritt-für-Schritt-Anleitung für Ecowitt</a>). Füge beide in WXStation Connect ein und tippe auf <strong>Meine Stationen suchen</strong> zur automatischen 1-Tap-Erkennung (ein manueller MAC-/IMEI-Modus ist ebenfalls verfügbar).</p>
+    <h3>Warum verlangt Ecowitt einen Stationsstandort?</h3>
+    <p>Die Echtzeit-API von Ecowitt liefert keine Koordinaten. Der Standort wird für Wettersymbole, Vorhersage, Luftqualität, Sonnenauf-/-untergang, Mondphasen und Finsternisse benötigt. Du kannst ihn bei der Einrichtung oder jederzeit in den Stationseinstellungen auf der Karte festlegen.</p>
+    <h3>Zusätzliche Ecowitt-Sensoren &amp; Aktualisierungsintervalle</h3>
+    <p>WXStation Connect zeigt weitere Sensoren deiner Ecowitt-Konsole an: Innenraum-CO₂/PM2.5/PM10, <strong>WH41/WH43</strong> (lokales PM2.5 neben Open-Meteo AQI), Blitz <strong>WH57</strong>, Bodenfeuchte <strong>WH51/WH52</strong>, Zusatzkanäle <strong>WH31/WN34/WN35</strong> und Wasserleck <strong>WH55</strong>. Ecowitt aktualisiert alle <strong>1–2 Min.</strong> (gegenüber mindestens 5 Min. bei Weather Underground).</p>
+    <h3>Wiederherstellung aus einem Backup: Warum muss ich die Schlüssel neu eingeben?</h3>
+    <p>Durch die verschlüsselte Speicherung der <strong>Sicherheitsstufe 2</strong> (Android Keystore AES-256-GCM und iOS Keychain + CryptoKit AES-GCM) werden API-Schlüssel, Application Keys und Widget-Daten lokal verschlüsselt und von Cloud-Backups ausgeschlossen. Bestehende Installationen migrieren automatisch; nach einer Backup-Wiederherstellung gib die Zugangsdaten einmalig neu ein.</p>
     <h3>WXStation Pro (Einmalkauf)</h3>
     <p>WXStation Pro ist ein <strong>einmaliger Kauf auf Lebenszeit</strong> (kein Abo). Pro schaltet frei:</p>
     <ul>
@@ -453,6 +497,7 @@
       <li><a href="https://ignaciocastellanoestrella-tech.github.io/Privacy-Policy/privacy-policy-weather-station.html" target="_blank" rel="noopener">Datenschutzerklärung</a></li>
       <li><a href="https://ignaciocastellanoestrella-tech.github.io/manual-api-key/" target="_blank" rel="noopener">API-Schlüssel-Anleitung</a></li>
       <li><a href="https://www.wunderground.com/" target="_blank" rel="noopener">Weather Underground</a></li>
+      <li><a href="https://www.ecowitt.net/" target="_blank" rel="noopener">Ecowitt</a></li>
       <li><a href="https://www.met.no/" target="_blank" rel="noopener">MET Norway</a></li>
       <li><a href="https://www.weather.gov/" target="_blank" rel="noopener">NOAA / National Weather Service</a></li>
       <li><a href="https://www.facebook.com/share/g/1DuundsTd5/" target="_blank" rel="noopener">Facebook-Nutzergruppe</a></li>
@@ -460,7 +505,7 @@
 
     <!-- ═══════════════════ fr-FR ═══════════════════ -->
     <h2 id="fr-FR">Support (fr-FR)</h2>
-    <div class="card">WXStation Connect est une application pour Android et iOS (iPhone et iPad) dédiée aux stations météo personnelles Weather Underground (PWS) : relevés en direct, carte interactive des stations, historique complet et rapports PDF, graphiques interactifs, prévisions horaires et à 10 jours (MET Norway, NOAA/NWS aux États-Unis avec alertes officielles et Weather Underground), qualité de l'air et pollens, phase lunaire et éclipses solaires/lunaires, Mode Console dédié, écran Actuel personnalisable, widgets d'écran d'accueil, unités personnalisables et 22 langues. Développée par <strong>Castellano Software</strong> ; indépendante et non affiliée ni sponsorisée par Weather Underground / The Weather Company, MET Norway, NOAA / NWS, Open-Meteo ni OPALE · IMCCE.</div>
+    <div class="card">WXStation Connect est une application pour Android et iOS (iPhone et iPad) dédiée aux stations météo personnelles Weather Underground (PWS) et Ecowitt (Froggit, Sainlogic, Fine Offset) : relevés en direct, carte interactive des stations, historique complet et rapports PDF, graphiques interactifs, prévisions horaires et à 10 jours (MET Norway, NOAA/NWS aux États-Unis avec alertes officielles et Weather Underground), qualité de l'air et pollens, phase lunaire et éclipses solaires/lunaires, Mode Console dédié, écran Actuel personnalisable, widgets d'écran d'accueil, unités personnalisables et 22 langues. Développée par <strong>Castellano Software</strong> ; indépendante et non affiliée ni sponsorisée par Weather Underground / The Weather Company, MET Norway, NOAA / NWS, Open-Meteo ni OPALE · IMCCE, Ecowitt / Fine Offset.</div>
     <h3>Contact</h3>
     <p>E-mail : <a href="mailto:castellanosoftware@outlook.com">castellanosoftware@outlook.com</a></p>
     <p>Veuillez indiquer le modèle de votre appareil, la version du système (iOS / Android), la version de l'application et une brève description du problème. Les captures d'écran sont utiles.</p>
@@ -481,6 +526,14 @@
       <li><strong>iOS :</strong> les widgets se rafraîchissent selon le calendrier du système ; appuyez sur le bouton de mise à jour du widget ou ouvrez l'app.</li>
       <li><strong>Android :</strong> autorisez l'actualisation en arrière-plan et désactivez les restrictions de batterie pour WXStation Connect.</li>
     </ul>
+    <h3>Comment ajouter des stations Ecowitt, Froggit, Sainlogic ou Fine Offset ?</h3>
+    <p>Récupérez votre <strong>Application Key</strong> et votre <strong>API Key</strong> sur <strong>ecowitt.net → Member Center → API Key</strong> (<a href="https://ignaciocastellanoestrella-tech.github.io/manual-api-key/#ecowitt" target="_blank" rel="noopener">guide Ecowitt étape par étape</a>). Collez-les dans WXStation Connect et appuyez sur <strong>Rechercher mes stations</strong> pour une détection automatique en un geste (un mode manuel MAC / IMEI est aussi disponible).</p>
+    <h3>Pourquoi Ecowitt demande-t-il l'emplacement de la station ?</h3>
+    <p>L'API temps réel d'Ecowitt ne transmet pas de coordonnées GPS. La position est nécessaire pour les icônes météo, les prévisions, la qualité de l'air, le lever/coucher du soleil, les phases lunaires et les éclipses. Vérifiez-la ou choisissez-la sur la carte lors de l'ajout ou dans les paramètres.</p>
+    <h3>Capteurs supplémentaires Ecowitt et intervalles d'actualisation</h3>
+    <p>WXStation Connect prend en charge les capteurs additionnels de votre console Ecowitt : CO₂/PM2.5/PM10 intérieur, <strong>WH41/WH43</strong> (PM2.5 local face à l'AQI Open-Meteo), foudre <strong>WH57</strong>, humidité du sol <strong>WH51/WH52</strong>, canaux supplémentaires <strong>WH31/WN34/WN35</strong> et fuites d'eau <strong>WH55</strong>. Actualisation toutes les <strong>1–2 min</strong> pour Ecowitt (contre 5 min minimum pour Weather Underground).</p>
+    <h3>Restauration d'une sauvegarde : pourquoi ressaisir mes clés ?</h3>
+    <p>Avec le stockage chiffré de <strong>Niveau de sécurité 2</strong> (Android Keystore AES-256-GCM et iOS Keychain + CryptoKit AES-GCM), les clés API, Application Keys et identifiants des widgets sont chiffrés localement et exclus des sauvegardes cloud. Les installations existantes migrent automatiquement ; après une restauration, saisissez à nouveau vos identifiants une fois.</p>
     <h3>WXStation Pro (achat unique)</h3>
     <p>WXStation Pro est un <strong>achat unique à vie</strong> (sans abonnement). Pro débloque :</p>
     <ul>
@@ -501,6 +554,7 @@
       <li><a href="https://ignaciocastellanoestrella-tech.github.io/Privacy-Policy/privacy-policy-weather-station.html" target="_blank" rel="noopener">Politique de confidentialité</a></li>
       <li><a href="https://ignaciocastellanoestrella-tech.github.io/manual-api-key/" target="_blank" rel="noopener">Guide de configuration de la clé API</a></li>
       <li><a href="https://www.wunderground.com/" target="_blank" rel="noopener">Weather Underground</a></li>
+      <li><a href="https://www.ecowitt.net/" target="_blank" rel="noopener">Ecowitt</a></li>
       <li><a href="https://www.met.no/" target="_blank" rel="noopener">MET Norway</a></li>
       <li><a href="https://www.weather.gov/" target="_blank" rel="noopener">NOAA / National Weather Service</a></li>
       <li><a href="https://www.facebook.com/share/g/1DuundsTd5/" target="_blank" rel="noopener">Communauté Facebook</a></li>
@@ -508,7 +562,7 @@
 
     <!-- ═══════════════════ it-IT ═══════════════════ -->
     <h2 id="it-IT">Supporto (it-IT)</h2>
-    <div class="card">WXStation Connect è un'app per Android e iOS (iPhone e iPad) dedicata alle stazioni meteo personali Weather Underground (PWS): dati in tempo reale, mappa interattiva delle stazioni, storico completo e report PDF, grafici interattivi, previsioni orarie e a 10 giorni (MET Norway, NOAA/NWS negli USA con allerte ufficiali e Weather Underground), qualità dell'aria e pollini, fasi lunari ed eclissi solari/lunari, Modalità Console dedicata, schermata Attuale personalizzabile, widget per la schermata Home, unità personalizzabili e 22 lingue. Sviluppata da <strong>Castellano Software</strong>; non affiliata né sponsorizzata da Weather Underground / The Weather Company, MET Norway, NOAA / NWS, Open-Meteo o OPALE · IMCCE.</div>
+    <div class="card">WXStation Connect è un'app per Android e iOS (iPhone e iPad) dedicata alle stazioni meteo personali Weather Underground (PWS) ed Ecowitt (Froggit, Sainlogic, Fine Offset): dati in tempo reale, mappa interattiva delle stazioni, storico completo e report PDF, grafici interattivi, previsioni orarie e a 10 giorni (MET Norway, NOAA/NWS negli USA con allerte ufficiali e Weather Underground), qualità dell'aria e pollini, fasi lunari ed eclissi solari/lunari, Modalità Console dedicata, schermata Attuale personalizzabile, widget per la schermata Home, unità personalizzabili e 22 lingue. Sviluppata da <strong>Castellano Software</strong>; non affiliata né sponsorizzata da Weather Underground / The Weather Company, MET Norway, NOAA / NWS, Open-Meteo o OPALE · IMCCE, Ecowitt / Fine Offset.</div>
     <h3>Contatto</h3>
     <p>Email: <a href="mailto:castellanosoftware@outlook.com">castellanosoftware@outlook.com</a></p>
     <p>Indica modello del dispositivo, versione del sistema (iOS / Android), versione dell'app e una breve descrizione del problema. Gli screenshot aiutano.</p>
@@ -529,6 +583,14 @@
       <li><strong>iOS:</strong> i widget si aggiornano secondo la pianificazione di sistema; usa il pulsante di aggiornamento sul widget o apri l'app.</li>
       <li><strong>Android:</strong> consenti l'aggiornamento in background e disattiva le restrizioni della batteria per WXStation Connect.</li>
     </ul>
+    <h3>Come aggiungo stazioni Ecowitt, Froggit, Sainlogic o Fine Offset?</h3>
+    <p>Ottieni <strong>Application Key</strong> e <strong>API Key</strong> su <strong>ecowitt.net → Member Center → API Key</strong> (<a href="https://ignaciocastellanoestrella-tech.github.io/manual-api-key/#ecowitt" target="_blank" rel="noopener">guida Ecowitt passo passo</a>). Incollale in WXStation Connect e tocca <strong>Trova le mie stazioni</strong> per il rilevamento automatico con un tocco (disponibile anche il metodo manuale MAC / IMEI).</p>
+    <h3>Perché Ecowitt richiede la posizione della stazione?</h3>
+    <p>L'API in tempo reale di Ecowitt non include le coordinate. La posizione serve per icone meteo, previsioni, qualità dell'aria, alba/tramonto, fasi lunari ed eclissi. Puoi confermarla o sceglierla sulla mappa durante la configurazione o nelle impostazioni della stazione.</p>
+    <h3>Sensori aggiuntivi Ecowitt e intervalli di aggiornamento</h3>
+    <p>WXStation Connect legge i sensori extra della console Ecowitt: CO₂/PM2.5/PM10 interni, <strong>WH41/WH43</strong> (PM2.5 locale accanto all'AQI Open-Meteo), fulmini <strong>WH57</strong>, umidità del suolo <strong>WH51/WH52</strong>, canali extra <strong>WH31/WN34/WN35</strong> e perdite d'acqua <strong>WH55</strong>. Le stazioni Ecowitt si aggiornano ogni <strong>1–2 min</strong> (rispetto al minimo di 5 min di Weather Underground).</p>
+    <h3>Ripristino da backup: perché devo reinserire le chiavi?</h3>
+    <p>Con l'archivio cifrato di <strong>Livello di Sicurezza 2</strong> (Android Keystore AES-256-GCM e iOS Keychain + CryptoKit AES-GCM), chiavi API, Application Key e credenziali dei widget sono cifrate sul dispositivo ed escluse dai backup cloud. Le installazioni esistenti migrano silenziosamente; dopo un ripristino da backup reinserisci le credenziali una volta.</p>
     <h3>WXStation Pro (acquisto una tantum)</h3>
     <p>WXStation Pro è un <strong>acquisto unico a vita</strong> (nessun abbonamento). Pro sblocca:</p>
     <ul>
@@ -549,6 +611,7 @@
       <li><a href="https://ignaciocastellanoestrella-tech.github.io/Privacy-Policy/privacy-policy-weather-station.html" target="_blank" rel="noopener">Informativa sulla Privacy</a></li>
       <li><a href="https://ignaciocastellanoestrella-tech.github.io/manual-api-key/" target="_blank" rel="noopener">Guida alla configurazione della chiave API</a></li>
       <li><a href="https://www.wunderground.com/" target="_blank" rel="noopener">Weather Underground</a></li>
+      <li><a href="https://www.ecowitt.net/" target="_blank" rel="noopener">Ecowitt</a></li>
       <li><a href="https://www.met.no/" target="_blank" rel="noopener">MET Norway</a></li>
       <li><a href="https://www.weather.gov/" target="_blank" rel="noopener">NOAA / National Weather Service</a></li>
       <li><a href="https://www.facebook.com/share/g/1DuundsTd5/" target="_blank" rel="noopener">Community utenti su Facebook</a></li>
@@ -556,7 +619,7 @@
 
     <!-- ═══════════════════ nb-NO ═══════════════════ -->
     <h2 id="nb-NO">Brukerstøtte (nb-NO)</h2>
-    <div class="card">WXStation Connect er en app for Android og iOS (iPhone og iPad) for personlige Weather Underground-værstasjoner (PWS): sanntidsmålinger, interaktivt stasjonskart, full historikk og PDF-rapporter, interaktive grafer, time- og 10-dagersvarsel (MET Norway, NOAA/NWS i USA med offisielle farevarsler samt Weather Underground), luftkvalitet og pollen, månefase og sol-/måneformørkelser, dedikert Konsollmodus, tilpassbar Nå-skjerm, widgets på hjemskjermen, egne enheter og 22 språk. Utviklet av <strong>Castellano Software</strong>; ikke tilknyttet eller sponset av Weather Underground / The Weather Company, MET Norway, NOAA / NWS, Open-Meteo eller OPALE · IMCCE.</div>
+    <div class="card">WXStation Connect er en app for Android og iOS (iPhone og iPad) for personlige værstasjoner fra Weather Underground (PWS) og Ecowitt (Froggit, Sainlogic, Fine Offset): sanntidsmålinger, interaktivt stasjonskart, full historikk og PDF-rapporter, interaktive grafer, time- og 10-dagersvarsel (MET Norway, NOAA/NWS i USA med offisielle farevarsler samt Weather Underground), luftkvalitet og pollen, månefase og sol-/måneformørkelser, dedikert Konsollmodus, tilpassbar Nå-skjerm, widgets på hjemskjermen, egne enheter og 22 språk. Utviklet av <strong>Castellano Software</strong>; ikke tilknyttet eller sponset av Weather Underground / The Weather Company, MET Norway, NOAA / NWS, Open-Meteo eller OPALE · IMCCE, Ecowitt / Fine Offset.</div>
     <h3>Kontakt</h3>
     <p>E-post: <a href="mailto:castellanosoftware@outlook.com">castellanosoftware@outlook.com</a></p>
     <p>Oppgi enhetsmodell, systemversjon (iOS / Android), appversjon og en kort beskrivelse av problemet. Skjermbilder hjelper.</p>
@@ -577,6 +640,14 @@
       <li><strong>iOS:</strong> widgeter oppdateres etter systemets tidsplan; bruk oppdateringsknappen på widgeten eller åpne appen.</li>
       <li><strong>Android:</strong> tillat bakgrunnsoppdatering og slå av batteribegrensninger for WXStation Connect.</li>
     </ul>
+    <h3>Hvordan legger jeg til Ecowitt-, Froggit-, Sainlogic- eller Fine Offset-stasjoner?</h3>
+    <p>Hent <strong>Application Key</strong> og <strong>API Key</strong> på <strong>ecowitt.net → Member Center → API Key</strong> (<a href="https://ignaciocastellanoestrella-tech.github.io/manual-api-key/#ecowitt" target="_blank" rel="noopener">trinn-for-trinn-guide for Ecowitt</a>). Lim inn begge i WXStation Connect og trykk <strong>Finn mine stasjoner</strong> for automatisk gjenkjenning med ett trykk (manuell MAC / IMEI er også tilgjengelig).</p>
+    <h3>Hvorfor krever Ecowitt at jeg angir stasjonens plassering?</h3>
+    <p>Ecowitts sanntids-API inkluderer ikke koordinater. Plasseringen kreves for værikoner, varsel, luftkvalitet, soloppgang/-nedgang, månefaser og formørkelser. Du kan bekrefte eller velge den på kartet under oppsett eller i stasjonsinnstillingene.</p>
+    <h3>Ekstra Ecowitt-sensorer og oppdateringsintervaller</h3>
+    <p>WXStation Connect støtter ekstra sensorer fra Ecowitt-konsollen: innendørs CO₂/PM2.5/PM10, <strong>WH41/WH43</strong> (lokal PM2.5 ved siden av Open-Meteo AQI), lyn <strong>WH57</strong>, jordfuktighet <strong>WH51/WH52</strong>, ekstra kanaler <strong>WH31/WN34/WN35</strong> og vannlekkasje <strong>WH55</strong>. Ecowitt oppdateres hvert <strong>1–2 min</strong> (mot minst 5 min på Weather Underground).</p>
+    <h3>Gjenoppretting fra sikkerhetskopi: hvorfor må jeg legge inn nøklene på nytt?</h3>
+    <p>Med kryptert lagring på <strong>Sikkerhetsnivå 2</strong> (Android Keystore AES-256-GCM og iOS Keychain + CryptoKit AES-GCM) krypteres API-nøkler, Application Keys og widget-data lokalt og ekskluderes fra skysikkerhetskopier. Eksisterende installasjoner migreres stille; etter gjenoppretting fra en sikkerhetskopi må du legge inn nøklene én gang til.</p>
     <h3>WXStation Pro (engangskjøp)</h3>
     <p>WXStation Pro er et <strong>livstids engangskjøp</strong> (uten abonnement). Pro låser opp:</p>
     <ul>
@@ -597,6 +668,7 @@
       <li><a href="https://ignaciocastellanoestrella-tech.github.io/Privacy-Policy/privacy-policy-weather-station.html" target="_blank" rel="noopener">Personvernerklæring</a></li>
       <li><a href="https://ignaciocastellanoestrella-tech.github.io/manual-api-key/" target="_blank" rel="noopener">Veiledning for API-nøkkel</a></li>
       <li><a href="https://www.wunderground.com/" target="_blank" rel="noopener">Weather Underground</a></li>
+      <li><a href="https://www.ecowitt.net/" target="_blank" rel="noopener">Ecowitt</a></li>
       <li><a href="https://www.met.no/" target="_blank" rel="noopener">MET Norway</a></li>
       <li><a href="https://www.weather.gov/" target="_blank" rel="noopener">NOAA / National Weather Service</a></li>
       <li><a href="https://www.facebook.com/share/g/1DuundsTd5/" target="_blank" rel="noopener">Brukergruppe på Facebook</a></li>
@@ -604,7 +676,7 @@
 
     <!-- ═══════════════════ nl-NL ═══════════════════ -->
     <h2 id="nl-NL">Ondersteuning (nl-NL)</h2>
-    <div class="card">WXStation Connect is een app voor Android en iOS (iPhone en iPad) voor persoonlijke Weather Underground-weerstations (PWS): actuele metingen, interactieve stationskaart, volledige historie en PDF-rapporten, interactieve grafieken, uurlijkse &amp; 10-daagse verwachting (MET Norway, NOAA/NWS in de VS met officiële waarschuwingen en Weather Underground), luchtkwaliteit &amp; pollen, maanfase &amp; zons-/maansverduisteringen, speciale Consolemodus, aanpasbaar Actueel-tabblad, startschermwidgets, aanpasbare eenheden en 22 talen. Ontwikkeld door <strong>Castellano Software</strong>; onafhankelijk van Weather Underground / The Weather Company, MET Norway, NOAA / NWS, Open-Meteo en OPALE · IMCCE.</div>
+    <div class="card">WXStation Connect is een app voor Android en iOS (iPhone en iPad) voor persoonlijke weerstations van Weather Underground (PWS) en Ecowitt (Froggit, Sainlogic, Fine Offset): actuele metingen, interactieve stationskaart, volledige historie en PDF-rapporten, interactieve grafieken, uurlijkse &amp; 10-daagse verwachting (MET Norway, NOAA/NWS in de VS met officiële waarschuwingen en Weather Underground), luchtkwaliteit &amp; pollen, maanfase &amp; zons-/maansverduisteringen, speciale Consolemodus, aanpasbaar Actueel-tabblad, startschermwidgets, aanpasbare eenheden en 22 talen. Ontwikkeld door <strong>Castellano Software</strong>; onafhankelijk van Weather Underground / The Weather Company, MET Norway, NOAA / NWS, Open-Meteo en OPALE · IMCCE, Ecowitt / Fine Offset.</div>
     <h3>Contact</h3>
     <p>E-mail: <a href="mailto:castellanosoftware@outlook.com">castellanosoftware@outlook.com</a></p>
     <p>Vermeld uw apparaatmodel, systeemversie (iOS / Android), appversie en een korte omschrijving van het probleem. Schermafbeeldingen helpen.</p>
@@ -625,6 +697,14 @@
       <li><strong>iOS:</strong> widgets verversen volgens het systeemschema; gebruik de verversknop op de widget of open de app.</li>
       <li><strong>Android:</strong> sta achtergrondverversing toe en schakel batterijbeperkingen voor WXStation Connect uit.</li>
     </ul>
+    <h3>Hoe voeg ik Ecowitt-, Froggit-, Sainlogic- of Fine Offset-stations toe?</h3>
+    <p>Haal je <strong>Application Key</strong> en <strong>API Key</strong> op via <strong>ecowitt.net → Member Center → API Key</strong> (<a href="https://ignaciocastellanoestrella-tech.github.io/manual-api-key/#ecowitt" target="_blank" rel="noopener">stapsgewijze Ecowitt-gids</a>). Plak beide in WXStation Connect en tik op <strong>Mijn stations zoeken</strong> voor automatische detectie met 1 tik (handmatige MAC / IMEI is ook mogelijk).</p>
+    <h3>Waarom vraagt Ecowitt om een stationslocatie?</h3>
+    <p>De Ecowitt realtime-API bevat geen coördinaten. De locatie is nodig voor weericonen, verwachting, luchtkwaliteit, zonsop-/-ondergang, maanfasen en eclipsen. Controleer of kies de locatie op de kaart tijdens het instellen of in de stationinstellingen.</p>
+    <h3>Extra Ecowitt-sensoren en verversingsintervallen</h3>
+    <p>WXStation Connect toont extra sensoren van je Ecowitt-console: binnen-CO₂/PM2.5/PM10, <strong>WH41/WH43</strong> (lokale PM2.5 naast Open-Meteo AQI), bliksem <strong>WH57</strong>, bodemvochtigheid <strong>WH51/WH52</strong>, extra kanalen <strong>WH31/WN34/WN35</strong> en waterlekkage <strong>WH55</strong>. Ecowitt ververst elke <strong>1–2 min</strong> (tegenover minimaal 5 min bij Weather Underground).</p>
+    <h3>Herstellen vanuit een back-up: waarom moet ik sleutels opnieuw invoeren?</h3>
+    <p>Met versleutelde opslag van <strong>Beveiligingsniveau 2</strong> (Android Keystore AES-256-GCM en iOS Keychain + CryptoKit AES-GCM) worden API-sleutels, Application Keys en widget-gegevens lokaal versleuteld en uitgesloten van cloudback-ups. Bestaande installaties migreren automatisch; na back-upherstel voer je ze eenmalig opnieuw in.</p>
     <h3>WXStation Pro (eenmalige aankoop)</h3>
     <p>WXStation Pro is een <strong>eenmalige levenslange aankoop</strong> (geen abonnement). Pro ontgrendelt:</p>
     <ul>
@@ -645,6 +725,7 @@
       <li><a href="https://ignaciocastellanoestrella-tech.github.io/Privacy-Policy/privacy-policy-weather-station.html" target="_blank" rel="noopener">Privacybeleid</a></li>
       <li><a href="https://ignaciocastellanoestrella-tech.github.io/manual-api-key/" target="_blank" rel="noopener">Handleiding API-sleutel</a></li>
       <li><a href="https://www.wunderground.com/" target="_blank" rel="noopener">Weather Underground</a></li>
+      <li><a href="https://www.ecowitt.net/" target="_blank" rel="noopener">Ecowitt</a></li>
       <li><a href="https://www.met.no/" target="_blank" rel="noopener">MET Norway</a></li>
       <li><a href="https://www.weather.gov/" target="_blank" rel="noopener">NOAA / National Weather Service</a></li>
       <li><a href="https://www.facebook.com/share/g/1DuundsTd5/" target="_blank" rel="noopener">Facebook-gebruikerscommunity</a></li>
@@ -652,7 +733,7 @@
 
     <!-- ═══════════════════ pl-PL ═══════════════════ -->
     <h2 id="pl-PL">Pomoc techniczna (pl-PL)</h2>
-    <div class="card">WXStation Connect to aplikacja na systemy Android i iOS (iPhone i iPad) do obsługi osobistych stacji pogodowych Weather Underground (PWS): dane na żywo, interaktywna mapa stacji, pełna historia i raporty PDF, interaktywne wykresy, prognoza godzinowa i 10-dniowa (MET Norway, NOAA/NWS w USA z oficjalnymi alertami oraz Weather Underground), jakość powietrza i pyłki, faza Księżyca oraz zaćmienia Słońca i Księżyca, dedykowany Tryb Konsoli, personalizacja ekranu Bieżące, widżety ekranu głównego, wybór jednostek i 22 języki. Stworzona przez <strong>Castellano Software</strong>; aplikacja nie jest powiązana ani sponsorowana przez Weather Underground / The Weather Company, MET Norway, NOAA / NWS, Open-Meteo ani OPALE · IMCCE.</div>
+    <div class="card">WXStation Connect to aplikacja na systemy Android i iOS (iPhone i iPad) do obsługi osobistych stacji pogodowych Weather Underground (PWS) oraz Ecowitt (Froggit, Sainlogic, Fine Offset): dane na żywo, interaktywna mapa stacji, pełna historia i raporty PDF, interaktywne wykresy, prognoza godzinowa i 10-dniowa (MET Norway, NOAA/NWS w USA z oficjalnymi alertami oraz Weather Underground), jakość powietrza i pyłki, faza Księżyca oraz zaćmienia Słońca i Księżyca, dedykowany Tryb Konsoli, personalizacja ekranu Bieżące, widżety ekranu głównego, wybór jednostek i 22 języki. Stworzona przez <strong>Castellano Software</strong>; aplikacja nie jest powiązana ani sponsorowana przez Weather Underground / The Weather Company, MET Norway, NOAA / NWS, Open-Meteo ani OPALE · IMCCE, Ecowitt / Fine Offset.</div>
     <h3>Kontakt</h3>
     <p>E-mail: <a href="mailto:castellanosoftware@outlook.com">castellanosoftware@outlook.com</a></p>
     <p>Podaj model urządzenia, wersję systemu (iOS / Android), wersję aplikacji oraz krótki opis problemu. Zrzuty ekranu będą bardzo pomocne.</p>
@@ -673,6 +754,14 @@
       <li><strong>iOS:</strong> widżety odświeżają się zgodnie z harmonogramem systemu; użyj przycisku odświeżania na widżecie lub otwórz aplikację.</li>
       <li><strong>Android:</strong> włącz pracę w tle i wyłącz ograniczenia baterii dla WXStation Connect.</li>
     </ul>
+    <h3>Jak dodać stacje Ecowitt, Froggit, Sainlogic lub Fine Offset?</h3>
+    <p>Uzyskaj <strong>Application Key</strong> i <strong>API Key</strong> na stronie <strong>ecowitt.net → Member Center → API Key</strong> (<a href="https://ignaciocastellanoestrella-tech.github.io/manual-api-key/#ecowitt" target="_blank" rel="noopener">instrukcja Ecowitt krok po kroku</a>). Wklej oba klucze w WXStation Connect i stuknij <strong>Znajdź moje stacje</strong>, aby wykryć je jednym stuknięciem (dostępny jest też tryb ręczny MAC / IMEI).</p>
+    <h3>Dlaczego Ecowitt wymaga ustawienia lokalizacji stacji?</h3>
+    <p>API Ecowitt w czasie rzeczywistym nie zwraca współrzędnych. Lokalizacja jest wymagana dla ikon pogody, prognozy, jakości powietrza, wschodu/zachodu słońca, faz Księżyca i zaćmień. Możesz ją potwierdzić lub wybrać na mapie podczas dodawania albo w ustawieniach stacji.</p>
+    <h3>Dodatkowe czujniki Ecowitt i interwały odświeżania</h3>
+    <p>WXStation Connect obsługuje dodatkowe czujniki konsoli Ecowitt: wewnętrzne CO₂/PM2.5/PM10, <strong>WH41/WH43</strong> (lokalne PM2.5 obok Open-Meteo AQI), wyładowania <strong>WH57</strong>, wilgotność gleby <strong>WH51/WH52</strong>, dodatkowe kanały <strong>WH31/WN34/WN35</strong> i czujniki zalania <strong>WH55</strong>. Ecowitt odświeża się co <strong>1–2 min</strong> (wobec minimum 5 min w Weather Underground).</p>
+    <h3>Przywracanie kopii zapasowej: dlaczego muszę ponownie wpisać klucze?</h3>
+    <p>Dzięki szyfrowanej pamięci <strong>Poziomu bezpieczeństwa 2</strong> (Android Keystore AES-256-GCM oraz iOS Keychain + CryptoKit AES-GCM) klucze API, Application Key i dane widżetów są szyfrowane lokalnie i wyłączone z kopii w chmurze. Istniejące instalacje migrują automatycznie; po przywróceniu kopii wpisz dane raz jeszcze.</p>
     <h3>WXStation Pro (jednorazowy zakup)</h3>
     <p>WXStation Pro to <strong>jednorazowy zakup dożywotni</strong> (bez subskrypcji). Pro odblokowuje:</p>
     <ul>
@@ -693,6 +782,7 @@
       <li><a href="https://ignaciocastellanoestrella-tech.github.io/Privacy-Policy/privacy-policy-weather-station.html" target="_blank" rel="noopener">Polityka prywatności</a></li>
       <li><a href="https://ignaciocastellanoestrella-tech.github.io/manual-api-key/" target="_blank" rel="noopener">Instrukcja konfiguracji klucza API</a></li>
       <li><a href="https://www.wunderground.com/" target="_blank" rel="noopener">Weather Underground</a></li>
+      <li><a href="https://www.ecowitt.net/" target="_blank" rel="noopener">Ecowitt</a></li>
       <li><a href="https://www.met.no/" target="_blank" rel="noopener">MET Norway</a></li>
       <li><a href="https://www.weather.gov/" target="_blank" rel="noopener">NOAA / National Weather Service</a></li>
       <li><a href="https://www.facebook.com/share/g/1DuundsTd5/" target="_blank" rel="noopener">Społeczność użytkowników na Facebooku</a></li>
@@ -700,7 +790,7 @@
 
     <!-- ═══════════════════ pt-PT ═══════════════════ -->
     <h2 id="pt-PT">Suporte (pt-PT)</h2>
-    <div class="card">WXStation Connect é uma aplicação para Android e iOS (iPhone e iPad) para estações meteorológicas pessoais Weather Underground (PWS): dados em tempo real, mapa interativo de descoberta de estações, histórico completo e relatórios PDF, gráficos interativos, previsão horária e a 10 dias (MET Norway, NOAA/NWS nos EUA com alertas oficiais e Weather Underground), qualidade do ar e pólen, fase lunar e eclipses solares/lunares, Modo Consola dedicado, ecrã Atual personalizável, widgets de ecrã inicial, unidades personalizáveis e 22 idiomas. Desenvolvida por <strong>Castellano Software</strong>; não afiliada nem patrocinada por Weather Underground / The Weather Company, MET Norway, NOAA / NWS, Open-Meteo ou OPALE · IMCCE.</div>
+    <div class="card">WXStation Connect é uma aplicação para Android e iOS (iPhone e iPad) para estações meteorológicas pessoais Weather Underground (PWS) e Ecowitt (Froggit, Sainlogic, Fine Offset): dados em tempo real, mapa interativo de descoberta de estações, histórico completo e relatórios PDF, gráficos interativos, previsão horária e a 10 dias (MET Norway, NOAA/NWS nos EUA com alertas oficiais e Weather Underground), qualidade do ar e pólen, fase lunar e eclipses solares/lunares, Modo Consola dedicado, ecrã Atual personalizável, widgets de ecrã inicial, unidades personalizáveis e 22 idiomas. Desenvolvida por <strong>Castellano Software</strong>; não afiliada nem patrocinada por Weather Underground / The Weather Company, MET Norway, NOAA / NWS, Open-Meteo ou OPALE · IMCCE, Ecowitt / Fine Offset.</div>
     <h3>Contacto</h3>
     <p>Email: <a href="mailto:castellanosoftware@outlook.com">castellanosoftware@outlook.com</a></p>
     <p>Indique o modelo do dispositivo, versão do sistema (iOS / Android), versão da app e uma breve descrição do problema. Capturas de ecrã ajudam.</p>
@@ -721,6 +811,14 @@
       <li><strong>iOS:</strong> os widgets atualizam conforme o agendamento do sistema; use o botão de atualizar no widget ou abra a app.</li>
       <li><strong>Android:</strong> ative a atualização em segundo plano e desative restrições de bateria para a WXStation Connect.</li>
     </ul>
+    <h3>Como adiciono estações Ecowitt, Froggit, Sainlogic ou Fine Offset?</h3>
+    <p>Obtém a tua <strong>Application Key</strong> e <strong>API Key</strong> em <strong>ecowitt.net → Member Center → API Key</strong> (<a href="https://ignaciocastellanoestrella-tech.github.io/manual-api-key/#ecowitt" target="_blank" rel="noopener">guia Ecowitt passo a passo</a>). Cola ambas no WXStation Connect e toca em <strong>Procurar as minhas estações</strong> para deteção automática num toque (existe também opção manual MAC / IMEI).</p>
+    <h3>Porque é que a Ecowitt pede a localização da estação?</h3>
+    <p>A API em tempo real da Ecowitt não inclui coordenadas. A localização é necessária para os ícones meteorológicos, previsão, qualidade do ar, nascer/pôr do sol, fases lunares e eclipses. Confirma-a ou escolhe-a no mapa ao adicionar ou nas definições da estação.</p>
+    <h3>Sensores extra Ecowitt e intervalos de atualização</h3>
+    <p>A WXStation Connect mostra sensores adicionais da tua consola Ecowitt: CO₂/PM2.5/PM10 interior, <strong>WH41/WH43</strong> (PM2.5 local junto ao AQI Open-Meteo), raios <strong>WH57</strong>, humidade do solo <strong>WH51/WH52</strong>, canais extra <strong>WH31/WN34/WN35</strong> e fugas de água <strong>WH55</strong>. O intervalo da Ecowitt é de <strong>1–2 min</strong> (contra o mínimo de 5 min no Weather Underground).</p>
+    <h3>Restaurar cópia de segurança: porque preciso de reintroduzir as chaves?</h3>
+    <p>Com o armazenamento cifrado de <strong>Nível de Segurança 2</strong> (Android Keystore AES-256-GCM e iOS Keychain + CryptoKit AES-GCM), as chaves API, Application Keys e credenciais dos widgets ficam cifradas localmente e excluídas das cópias na nuvem. As instalações existentes migram em silêncio; ao restaurar um backup basta introduzir as credenciais uma vez.</p>
     <h3>WXStation Pro (compra única)</h3>
     <p>WXStation Pro é uma <strong>compra única vitalícia</strong> (sem subscrição). O Pro desbloqueia:</p>
     <ul>
@@ -741,6 +839,7 @@
       <li><a href="https://ignaciocastellanoestrella-tech.github.io/Privacy-Policy/privacy-policy-weather-station.html" target="_blank" rel="noopener">Política de Privacidade</a></li>
       <li><a href="https://ignaciocastellanoestrella-tech.github.io/manual-api-key/" target="_blank" rel="noopener">Guia de configuração da chave API</a></li>
       <li><a href="https://www.wunderground.com/" target="_blank" rel="noopener">Weather Underground</a></li>
+      <li><a href="https://www.ecowitt.net/" target="_blank" rel="noopener">Ecowitt</a></li>
       <li><a href="https://www.met.no/" target="_blank" rel="noopener">MET Norway</a></li>
       <li><a href="https://www.weather.gov/" target="_blank" rel="noopener">NOAA / National Weather Service</a></li>
       <li><a href="https://www.facebook.com/share/g/1DuundsTd5/" target="_blank" rel="noopener">Comunidade de utilizadores no Facebook</a></li>
@@ -748,7 +847,7 @@
 
     <!-- ═══════════════════ sv-SE ═══════════════════ -->
     <h2 id="sv-SE">Support (sv-SE)</h2>
-    <div class="card">WXStation Connect är en app för Android och iOS (iPhone och iPad) för personliga väderstationer på Weather Underground (PWS): realtidsdata, interaktiv stationskarta, fullständig historik och PDF-rapporter, interaktiva grafer, tim- och 10-dygnsprognos (MET Norway, NOAA/NWS i USA med officiella varningar samt Weather Underground), luftkvalitet och pollen, månfas och sol-/månförmörkelser, dedikerat Konsolläge, anpassningsbar Aktuellt-flik, hemskärmswidgetar, anpassade enheter och 22 språk. Utvecklad av <strong>Castellano Software</strong>; inte ansluten till eller sponsrad av Weather Underground / The Weather Company, MET Norway, NOAA / NWS, Open-Meteo eller OPALE · IMCCE.</div>
+    <div class="card">WXStation Connect är en app för Android och iOS (iPhone och iPad) för personliga väderstationer på Weather Underground (PWS) och Ecowitt (Froggit, Sainlogic, Fine Offset): realtidsdata, interaktiv stationskarta, fullständig historik och PDF-rapporter, interaktiva grafer, tim- och 10-dygnsprognos (MET Norway, NOAA/NWS i USA med officiella varningar samt Weather Underground), luftkvalitet och pollen, månfas och sol-/månförmörkelser, dedikerat Konsolläge, anpassningsbar Aktuellt-flik, hemskärmswidgetar, anpassade enheter och 22 språk. Utvecklad av <strong>Castellano Software</strong>; inte ansluten till eller sponsrad av Weather Underground / The Weather Company, MET Norway, NOAA / NWS, Open-Meteo eller OPALE · IMCCE, Ecowitt / Fine Offset.</div>
     <h3>Kontakt</h3>
     <p>E-post: <a href="mailto:castellanosoftware@outlook.com">castellanosoftware@outlook.com</a></p>
     <p>Ange enhetsmodell, systemversion (iOS / Android), appversion och en kort beskrivning av problemet. Skärmbilder hjälper.</p>
@@ -769,6 +868,14 @@
       <li><strong>iOS:</strong> widgetar uppdateras enligt systemets schema; använd uppdateringsknappen på widgeten eller öppna appen.</li>
       <li><strong>Android:</strong> tillåt bakgrundsuppdatering och stäng av batteribegränsningar för WXStation Connect.</li>
     </ul>
+    <h3>Hur lägger jag till Ecowitt-, Froggit-, Sainlogic- eller Fine Offset-stationer?</h3>
+    <p>Hämta din <strong>Application Key</strong> och <strong>API Key</strong> på <strong>ecowitt.net → Member Center → API Key</strong> (<a href="https://ignaciocastellanoestrella-tech.github.io/manual-api-key/#ecowitt" target="_blank" rel="noopener">steg-för-steg-guide för Ecowitt</a>). Klistra in båda i WXStation Connect och tryck på <strong>Hitta mina stationer</strong> för automatisk sökning med 1 tryck (manuellt MAC / IMEI-läge finns också).</p>
+    <h3>Varför kräver Ecowitt att stationens plats anges?</h3>
+    <p>Ecowitts realtids-API innehåller inga koordinater. Platsen behövs för väderikoner, prognos, luftkvalitet, soluppgång/-nedgång, månfaser och förmörkelser. Bekräfta eller välj plats på kartan vid inställning eller i stationsinställningarna.</p>
+    <h3>Extra Ecowitt-sensorer och uppdateringsintervall</h3>
+    <p>WXStation Connect visar extrasensorer från din Ecowitt-konsol: inomhus CO₂/PM2.5/PM10, <strong>WH41/WH43</strong> (lokal PM2.5 vid sidan av Open-Meteo AQI), blixt <strong>WH57</strong>, markfuktighet <strong>WH51/WH52</strong>, extra kanaler <strong>WH31/WN34/WN35</strong> och vattenläcka <strong>WH55</strong>. Ecowitt uppdateras var <strong>1–2 min</strong> (jämfört med minst 5 min för Weather Underground).</p>
+    <h3>Återställa säkerhetskopia: varför måste jag ange nycklarna igen?</h3>
+    <p>Med krypterad lagring på <strong>Säkerhetsnivå 2</strong> (Android Keystore AES-256-GCM och iOS Keychain + CryptoKit AES-GCM) krypteras API-nycklar, Application Keys och widget-uppgifter lokalt och undantas från molnbackuper. Befintliga installationer migreras automatiskt; efter en backup-återställning anger du uppgifterna en gång till.</p>
     <h3>WXStation Pro (engångsköp)</h3>
     <p>WXStation Pro är ett <strong>livstids engångsköp</strong> (ingen prenumeration). Pro låser upp:</p>
     <ul>
@@ -789,6 +896,7 @@
       <li><a href="https://ignaciocastellanoestrella-tech.github.io/Privacy-Policy/privacy-policy-weather-station.html" target="_blank" rel="noopener">Integritetspolicy</a></li>
       <li><a href="https://ignaciocastellanoestrella-tech.github.io/manual-api-key/" target="_blank" rel="noopener">Guide för API-nyckel</a></li>
       <li><a href="https://www.wunderground.com/" target="_blank" rel="noopener">Weather Underground</a></li>
+      <li><a href="https://www.ecowitt.net/" target="_blank" rel="noopener">Ecowitt</a></li>
       <li><a href="https://www.met.no/" target="_blank" rel="noopener">MET Norway</a></li>
       <li><a href="https://www.weather.gov/" target="_blank" rel="noopener">NOAA / National Weather Service</a></li>
       <li><a href="https://www.facebook.com/share/g/1DuundsTd5/" target="_blank" rel="noopener">Användargrupp på Facebook</a></li>
@@ -796,7 +904,7 @@
 
     <!-- ═══════════════════ tr-TR ═══════════════════ -->
     <h2 id="tr-TR">Destek (tr-TR)</h2>
-    <div class="card">WXStation Connect, Weather Underground kişisel hava istasyonları (PWS) için geliştirilmiş Android ve iOS (iPhone ve iPad) uygulamasıdır: canlı veriler, etkileşimli istasyon haritası, tam geçmiş ve PDF raporları, etkileşimli grafikler, saatlik ve 10 günlük tahminler (MET Norway, ABD'de resmi uyarılı NOAA/NWS ve Weather Underground), hava kalitesi ve polen, Ay evresi ile Güneş/Ay tutulmaları, özel Konsol Modu, özelleştirilebilir Anlık ekranı, ana ekran widget'ları, özelleştirilebilir birimler ve 22 dil desteği sunar. <strong>Castellano Software</strong> tarafından geliştirilmiştir; Weather Underground / The Weather Company, MET Norway, NOAA / NWS, Open-Meteo veya OPALE · IMCCE ile bağlantılı değildir.</div>
+    <div class="card">WXStation Connect, Weather Underground (PWS) ve Ecowitt (Froggit, Sainlogic, Fine Offset) kişisel hava istasyonları için geliştirilmiş Android ve iOS (iPhone ve iPad) uygulamasıdır: canlı veriler, etkileşimli istasyon haritası, tam geçmiş ve PDF raporları, etkileşimli grafikler, saatlik ve 10 günlük tahminler (MET Norway, ABD'de resmi uyarılı NOAA/NWS ve Weather Underground), hava kalitesi ve polen, Ay evresi ile Güneş/Ay tutulmaları, özel Konsol Modu, özelleştirilebilir Anlık ekranı, ana ekran widget'ları, özelleştirilebilir birimler ve 22 dil desteği sunar. <strong>Castellano Software</strong> tarafından geliştirilmiştir; Weather Underground / The Weather Company, MET Norway, NOAA / NWS, Open-Meteo veya OPALE · IMCCE, Ecowitt / Fine Offset ile bağlantılı değildir.</div>
     <h3>İletişim</h3>
     <p>E-posta: <a href="mailto:castellanosoftware@outlook.com">castellanosoftware@outlook.com</a></p>
     <p>Cihaz modelini, işletim sistemi sürümünü (iOS / Android), uygulama sürümünü ve sorunun kısa bir açıklamasını paylaşın. Ekran görüntüleri yardımcı olur.</p>
@@ -817,6 +925,14 @@
       <li><strong>iOS:</strong> widget'lar sistem takvimine göre yenilenir; widget üzerindeki yenileme düğmesini kullanın veya uygulamayı açın.</li>
       <li><strong>Android:</strong> WXStation Connect için arka plan yenilemeye izin verin ve pil kısıtlamalarını devre dışı bırakın.</li>
     </ul>
+    <h3>Ecowitt, Froggit, Sainlogic veya Fine Offset istasyonlarını nasıl eklerim?</h3>
+    <p><strong>Application Key</strong> ve <strong>API Key</strong> değerlerinizi <strong>ecowitt.net → Member Center → API Key</strong> bölümünden alın (<a href="https://ignaciocastellanoestrella-tech.github.io/manual-api-key/#ecowitt" target="_blank" rel="noopener">adım adım Ecowitt rehberi</a>). İkisini de WXStation Connect'e yapıştırıp tek dokunuşla otomatik bulma için <strong>İstasyonlarımı bul</strong> seçeneğine dokunun (manuel MAC / IMEI seçeneği de mevcuttur).</p>
+    <h3>Ecowitt neden istasyon konumu istiyor?</h3>
+    <p>Ecowitt gerçek zamanlı API'si koordinat göndermez. Hava durumu simgeleri, tahmin, hava kalitesi, gün doğumu/batımı, ay evreleri ve tutulmalar için konum gereklidir. Kurulum sırasında veya istasyon ayarlarından harita üzerinden doğrulayıp seçebilirsiniz.</p>
+    <h3>Ecowitt ek sensörleri ve yenileme aralıkları</h3>
+    <p>WXStation Connect, Ecowitt konsolunuzdaki ek sensörleri destekler: iç mekan CO₂/PM2.5/PM10, <strong>WH41/WH43</strong> (Open-Meteo AQI yanında yerel PM2.5), yıldırım <strong>WH57</strong>, toprak nemi <strong>WH51/WH52</strong>, ek kanallar <strong>WH31/WN34/WN35</strong> ve su sızıntısı <strong>WH55</strong>. Ecowitt istasyonları <strong>1–2 dk</strong> aralıklarla yenilenir (Weather Underground alt sınırı 5 dk'dır).</p>
+    <h3>Yedekten geri yükleme: anahtarları neden yeniden girmeliyim?</h3>
+    <p><strong>Güvenlik Düzeyi 2</strong> şifreli depolama (Android Keystore AES-256-GCM ve iOS Keychain + CryptoKit AES-GCM) ile API anahtarları, Application Key değerleri ve widget kimlik bilgileri cihazda yerel olarak şifrelenir ve bulut yedeklerinden hariç tutulur. Mevcut kurulumlar otomatik taşınır; yedekten geri yükleme sonrası bilgilerinizi bir kez yeniden girin.</p>
     <h3>WXStation Pro (tek seferlik satın alma)</h3>
     <p>WXStation Pro <strong>ömür boyu tek seferlik satın almadır</strong> (abonelik yoktur). Pro şunları açar:</p>
     <ul>
@@ -837,6 +953,7 @@
       <li><a href="https://ignaciocastellanoestrella-tech.github.io/Privacy-Policy/privacy-policy-weather-station.html" target="_blank" rel="noopener">Gizlilik Politikası</a></li>
       <li><a href="https://ignaciocastellanoestrella-tech.github.io/manual-api-key/" target="_blank" rel="noopener">API anahtarı kurulum kılavuzu</a></li>
       <li><a href="https://www.wunderground.com/" target="_blank" rel="noopener">Weather Underground</a></li>
+      <li><a href="https://www.ecowitt.net/" target="_blank" rel="noopener">Ecowitt</a></li>
       <li><a href="https://www.met.no/" target="_blank" rel="noopener">MET Norway</a></li>
       <li><a href="https://www.weather.gov/" target="_blank" rel="noopener">NOAA / National Weather Service</a></li>
       <li><a href="https://www.facebook.com/share/g/1DuundsTd5/" target="_blank" rel="noopener">Facebook Kullanıcı Topluluğu</a></li>
@@ -844,7 +961,7 @@
 
     <!-- ═══════════════════ bg-BG ═══════════════════ -->
     <h2 id="bg-BG">Поддръжка (bg-BG)</h2>
-    <div class="card">WXStation Connect е приложение за Android и iOS (iPhone и iPad) за лични метеостанции в Weather Underground (PWS): данни в реално време, интерактивна карта на станциите, пълна история и PDF отчети, интерактивни графики, почасова и 10-дневна прогноза (MET Norway, NOAA/NWS в САЩ с официални предупреждения и Weather Underground), качество на въздуха и полени, фаза на Луната и слънчеви/лунни затъмнения, специален Режим Конзола, персонализируем екран Текущи, уиджети на началния екран, персонализируеми единици и 22 езика. Разработено от <strong>Castellano Software</strong>; приложението не е свързано със или спонсорирано от Weather Underground / The Weather Company, MET Norway, NOAA / NWS, Open-Meteo или OPALE · IMCCE.</div>
+    <div class="card">WXStation Connect е приложение за Android и iOS (iPhone и iPad) за лични метеостанции в Weather Underground (PWS) и Ecowitt (Froggit, Sainlogic, Fine Offset): данни в реално време, интерактивна карта на станциите, пълна история и PDF отчети, интерактивни графики, почасова и 10-дневна прогноза (MET Norway, NOAA/NWS в САЩ с официални предупреждения и Weather Underground), качество на въздуха и полени, фаза на Луната и слънчеви/лунни затъмнения, специален Режим Конзола, персонализируем екран Текущи, уиджети на началния екран, персонализируеми единици и 22 езика. Разработено от <strong>Castellano Software</strong>; приложението не е свързано със или спонсорирано от Weather Underground / The Weather Company, MET Norway, NOAA / NWS, Open-Meteo или OPALE · IMCCE, Ecowitt / Fine Offset.</div>
     <h3>Контакт</h3>
     <p>Имейл: <a href="mailto:castellanosoftware@outlook.com">castellanosoftware@outlook.com</a></p>
     <p>Моля, посочете модел на устройството, версия на системата (iOS / Android), версия на приложението и кратко описание на проблема. Екранните снимки помагат.</p>
@@ -865,6 +982,14 @@
       <li><strong>iOS:</strong> уиджетите се обновяват по график, контролиран от системата; използвайте бутона за обновяване на уиджета или отворете приложението.</li>
       <li><strong>Android:</strong> разрешете фоновото обновяване и деактивирайте ограниченията на батерията за WXStation Connect.</li>
     </ul>
+    <h3>Как да добавя станции Ecowitt, Froggit, Sainlogic или Fine Offset?</h3>
+    <p>Вземете своите <strong>Application Key</strong> и <strong>API Key</strong> от <strong>ecowitt.net → Member Center → API Key</strong> (<a href="https://ignaciocastellanoestrella-tech.github.io/manual-api-key/#ecowitt" target="_blank" rel="noopener">ръководство за Ecowitt стъпка по стъпка</a>). Поставете ги в WXStation Connect и натиснете <strong>Намери моите станции</strong> за автоматично откриване с 1 докосване (налична е и ръчна опция MAC / IMEI).</p>
+    <h3>Защо Ecowitt изисква местоположение на станцията?</h3>
+    <p>Ecowitt API в реално време не включва координати. Местоположението е необходимо за иконите за времето, прогнозата, качеството на въздуха, изгрева/залеза, фазите на Луната и затъмненията. Потвърдете го или го изберете на картата при добавяне или в настройките на станцията.</p>
+    <h3>Допълнителни сензори на Ecowitt и интервали на обновяване</h3>
+    <p>WXStation Connect поддържа допълнителни сензори от вашата конзола Ecowitt: вътрешни CO₂/PM2.5/PM10, <strong>WH41/WH43</strong> (локален PM2.5 редом с Open-Meteo AQI), мълнии <strong>WH57</strong>, влажност на почвата <strong>WH51/WH52</strong>, допълнителни канали <strong>WH31/WN34/WN35</strong> и течове на вода <strong>WH55</strong>. Ecowitt се обновява на <strong>1–2 мин</strong> (срещу минимум 5 мин при Weather Underground).</p>
+    <h3>Възстановяване от резервно копие: защо трябва да въведа ключовете отново?</h3>
+    <p>При криптираното съхранение от <strong>Ниво на сигурност 2</strong> (Android Keystore AES-256-GCM и iOS Keychain + CryptoKit AES-GCM) API ключовете, Application Key и данните за уиджетите са криптирани локално и изключени от облачните архиви. Съществуващите инсталации се мигрират автоматично; след възстановяване от архив въведете данните си еднократно отново.</p>
     <h3>WXStation Pro (еднократна покупка)</h3>
     <p>WXStation Pro е <strong>доживотна еднократна покупка</strong> (без абонамент). Pro отключва:</p>
     <ul>
@@ -885,6 +1010,7 @@
       <li><a href="https://ignaciocastellanoestrella-tech.github.io/Privacy-Policy/privacy-policy-weather-station.html" target="_blank" rel="noopener">Политика за поверителност</a></li>
       <li><a href="https://ignaciocastellanoestrella-tech.github.io/manual-api-key/" target="_blank" rel="noopener">Ръководство за настройка на API ключ</a></li>
       <li><a href="https://www.wunderground.com/" target="_blank" rel="noopener">Weather Underground</a></li>
+      <li><a href="https://www.ecowitt.net/" target="_blank" rel="noopener">Ecowitt</a></li>
       <li><a href="https://www.met.no/" target="_blank" rel="noopener">MET Norway</a></li>
       <li><a href="https://www.weather.gov/" target="_blank" rel="noopener">NOAA / National Weather Service</a></li>
       <li><a href="https://www.facebook.com/share/g/1DuundsTd5/" target="_blank" rel="noopener">Потребителска общност във Facebook</a></li>
@@ -892,7 +1018,7 @@
 
     <!-- ═══════════════════ hu-HU ═══════════════════ -->
     <h2 id="hu-HU">Támogatás (hu-HU)</h2>
-    <div class="card">A WXStation Connect egy Android és iOS (iPhone és iPad) alkalmazás személyes Weather Underground meteorológiai állomásokhoz (PWS): valós idejű adatok, interaktív állomástérkép, teljes előzmények és PDF-jelentések, interaktív grafikonok, órás és 10 napos előrejelzés (MET Norway, az USA-ban hivatalos riasztásokkal rendelkező NOAA/NWS és Weather Underground), levegőminőség és pollen, holdfázis, nap- és holdfogyatkozások, dedikált Konzol mód, testreszabható Aktuális képernyő, kezdőképernyő-widgetek, testreszabható mértékegységek és 22 nyelv. Készítette a <strong>Castellano Software</strong>; nem áll kapcsolatban és nem támogatja a Weather Underground / The Weather Company, a MET Norway, a NOAA / NWS, az Open-Meteo vagy az OPALE · IMCCE.</div>
+    <div class="card">A WXStation Connect egy Android és iOS (iPhone és iPad) alkalmazás személyes Weather Underground (PWS) és Ecowitt (Froggit, Sainlogic, Fine Offset) meteorológiai állomásokhoz: valós idejű adatok, interaktív állomástérkép, teljes előzmények és PDF-jelentések, interaktív grafikonok, órás és 10 napos előrejelzés (MET Norway, az USA-ban hivatalos riasztásokkal rendelkező NOAA/NWS és Weather Underground), levegőminőség és pollen, holdfázis, nap- és holdfogyatkozások, dedikált Konzol mód, testreszabható Aktuális képernyő, kezdőképernyő-widgetek, testreszabható mértékegységek és 22 nyelv. Készítette a <strong>Castellano Software</strong>; nem áll kapcsolatban és nem támogatja a Weather Underground / The Weather Company, a MET Norway, a NOAA / NWS, az Open-Meteo vagy az OPALE · IMCCE, Ecowitt / Fine Offset.</div>
     <h3>Kapcsolat</h3>
     <p>E-mail: <a href="mailto:castellanosoftware@outlook.com">castellanosoftware@outlook.com</a></p>
     <p>Kérjük, adja meg az eszköz típusát, a rendszer verzióját (iOS / Android), az alkalmazás verzióját és a hiba rövid leírását. A képernyőképek segítenek.</p>
@@ -913,6 +1039,14 @@
       <li><strong>iOS:</strong> a widgetek a rendszer ütemezése szerint frissülnek; használja a widget frissítés gombját vagy nyissa meg az alkalmazást.</li>
       <li><strong>Android:</strong> engedélyezze a háttérfrissítést, és kapcsolja ki az akkumulátor-korlátozásokat a WXStation Connect számára.</li>
     </ul>
+    <h3>Hogyan adhatok hozzá Ecowitt, Froggit, Sainlogic vagy Fine Offset állomásokat?</h3>
+    <p>Szerezd be az <strong>Application Key</strong> és <strong>API Key</strong> kulcsokat az <strong>ecowitt.net → Member Center → API Key</strong> oldalon (<a href="https://ignaciocastellanoestrella-tech.github.io/manual-api-key/#ecowitt" target="_blank" rel="noopener">lépésről lépésre Ecowitt útmutató</a>). Illeszd be mindkettőt a WXStation Connectbe, majd koppints az <strong>Állomásaim keresése</strong> gombra az 1 érintéses automatikus felismeréshez (kézi MAC / IMEI mód is elérhető).</p>
+    <h3>Miért kér helymeghatározást az Ecowitt?</h3>
+    <p>Az Ecowitt valós idejű API-ja nem tartalmaz koordinátákat. A helyszín szükséges az időjárás-ikonokhoz, előrejelzéshez, levegőminőséghez, napkeltéhez/napnyugtához, holdfázisokhoz és fogyatkozásokhoz. A beállítás során vagy az állomás beállításaiban a térképen adhatod meg.</p>
+    <h3>Ecowitt kiegészítő szenzorok és frissítési időközök</h3>
+    <p>A WXStation Connect megjeleníti az Ecowitt konzol extra szenzorait: beltéri CO₂/PM2.5/PM10, <strong>WH41/WH43</strong> (helyi PM2.5 az Open-Meteo AQI mellett), villám <strong>WH57</strong>, talajnedvesség <strong>WH51/WH52</strong>, extra csatornák <strong>WH31/WN34/WN35</strong> és vízszivárgás <strong>WH55</strong>. Az Ecowitt <strong>1–2 percenként</strong> frissül (a Weather Underground 5 perces minimumával szemben).</p>
+    <h3>Biztonsági mentés visszaállítása: miért kell újra megadnom a kulcsokat?</h3>
+    <p>A <strong>2-es biztonsági szintű</strong> titkosított tárolással (Android Keystore AES-256-GCM és iOS Keychain + CryptoKit AES-GCM) az API-kulcsok, Application Key-ek és widget-adatok helyben titkosítva tárolódnak, és ki vannak zárva a felhőmentésekből. A meglévő telepítések automatikusan migrálódnak; visszaállítás után egyszer add meg újra őket.</p>
     <h3>WXStation Pro (egyszeri vásárlás)</h3>
     <p>A WXStation Pro egy <strong>élethosszig tartó egyszeri vásárlás</strong> (előfizetés nélkül). A Pro feloldja:</p>
     <ul>
@@ -933,6 +1067,7 @@
       <li><a href="https://ignaciocastellanoestrella-tech.github.io/Privacy-Policy/privacy-policy-weather-station.html" target="_blank" rel="noopener">Adatvédelmi irányelvek</a></li>
       <li><a href="https://ignaciocastellanoestrella-tech.github.io/manual-api-key/" target="_blank" rel="noopener">API-kulcs beállítási útmutató</a></li>
       <li><a href="https://www.wunderground.com/" target="_blank" rel="noopener">Weather Underground</a></li>
+      <li><a href="https://www.ecowitt.net/" target="_blank" rel="noopener">Ecowitt</a></li>
       <li><a href="https://www.met.no/" target="_blank" rel="noopener">MET Norway</a></li>
       <li><a href="https://www.weather.gov/" target="_blank" rel="noopener">NOAA / National Weather Service</a></li>
       <li><a href="https://www.facebook.com/share/g/1DuundsTd5/" target="_blank" rel="noopener">Facebook felhasználói közösség</a></li>
@@ -940,7 +1075,7 @@
 
     <!-- ═══════════════════ ro-RO ═══════════════════ -->
     <h2 id="ro-RO">Asistență (ro-RO)</h2>
-    <div class="card">WXStation Connect este o aplicație pentru Android și iOS (iPhone și iPad) pentru stații meteo personale Weather Underground (PWS): date în timp real, hartă interactivă a stațiilor, istoric complet și rapoarte PDF, grafice interactive, prognoză pe ore și pe 10 zile (MET Norway, NOAA/NWS în SUA cu alerte oficiale și Weather Underground), calitatea aerului și polen, faza Lunii și eclipse solare/lunare, Mod Consolă dedicat, ecran Actual personalizabil, widgeturi pe ecranul principal, unități personalizabile și 22 de limbi. Dezvoltată de <strong>Castellano Software</strong>; neafiliată și nesponsorizată de Weather Underground / The Weather Company, MET Norway, NOAA / NWS, Open-Meteo sau OPALE · IMCCE.</div>
+    <div class="card">WXStation Connect este o aplicație pentru Android și iOS (iPhone și iPad) pentru stații meteo personale Weather Underground (PWS) și Ecowitt (Froggit, Sainlogic, Fine Offset): date în timp real, hartă interactivă a stațiilor, istoric complet și rapoarte PDF, grafice interactive, prognoză pe ore și pe 10 zile (MET Norway, NOAA/NWS în SUA cu alerte oficiale și Weather Underground), calitatea aerului și polen, faza Lunii și eclipse solare/lunare, Mod Consolă dedicat, ecran Actual personalizabil, widgeturi pe ecranul principal, unități personalizabile și 22 de limbi. Dezvoltată de <strong>Castellano Software</strong>; neafiliată și nesponsorizată de Weather Underground / The Weather Company, MET Norway, NOAA / NWS, Open-Meteo sau OPALE · IMCCE, Ecowitt / Fine Offset.</div>
     <h3>Contact</h3>
     <p>Email: <a href="mailto:castellanosoftware@outlook.com">castellanosoftware@outlook.com</a></p>
     <p>Vă rugăm să includeți modelul dispozitivului, versiunea sistemului (iOS / Android), versiunea aplicației și o scurtă descriere a problemei. Capturile de ecran ajută.</p>
@@ -961,6 +1096,14 @@
       <li><strong>iOS:</strong> widgeturile se actualizează după programul sistemului; folosiți butonul de reîmprospătare de pe widget sau deschideți aplicația.</li>
       <li><strong>Android:</strong> permiteți reîmprospătarea în fundal și dezactivați restricțiile de baterie pentru WXStation Connect.</li>
     </ul>
+    <h3>Cum adaug stații Ecowitt, Froggit, Sainlogic sau Fine Offset?</h3>
+    <p>Obține <strong>Application Key</strong> și <strong>API Key</strong> din <strong>ecowitt.net → Member Center → API Key</strong> (<a href="https://ignaciocastellanoestrella-tech.github.io/manual-api-key/#ecowitt" target="_blank" rel="noopener">ghid Ecowitt pas cu pas</a>). Lipește-le în WXStation Connect și apasă <strong>Găsește stațiile mele</strong> pentru detectare automată dintr-o atingere (există și opțiune manuală MAC / IMEI).</p>
+    <h3>De ce cere Ecowitt setarea locației stației?</h3>
+    <p>API-ul Ecowitt în timp real nu include coordonate. Locația este necesară pentru pictogramele meteo, prognoză, calitatea aerului, răsărit/apus, fazele Lunii și eclipse. O poți confirma sau alege pe hartă la configurare sau în setările stației.</p>
+    <h3>Senzori suplimentari Ecowitt și intervale de actualizare</h3>
+    <p>WXStation Connect suportă senzorii extra ai consolei Ecowitt: CO₂/PM2.5/PM10 interior, <strong>WH41/WH43</strong> (PM2.5 local lângă AQI Open-Meteo), fulgere <strong>WH57</strong>, umiditatea solului <strong>WH51/WH52</strong>, canale extra <strong>WH31/WN34/WN35</strong> și scurgeri de apă <strong>WH55</strong>. Ecowitt se actualizează la <strong>1–2 min</strong> (față de minim 5 min la Weather Underground).</p>
+    <h3>Restaurare din backup: de ce trebuie să reintroduc cheile?</h3>
+    <p>Prin stocarea criptată de <strong>Nivel de Securitate 2</strong> (Android Keystore AES-256-GCM și iOS Keychain + CryptoKit AES-GCM), cheile API, Application Keys și datele widgeturilor sunt criptate local și excluse din copiile din cloud. Instalările existente migrează automat; după restaurarea unui backup reintrodu-le o singură dată.</p>
     <h3>WXStation Pro (achiziție unică)</h3>
     <p>WXStation Pro este o <strong>achiziție unică pe viață</strong> (fără abonament). Pro deblochează:</p>
     <ul>
@@ -981,6 +1124,7 @@
       <li><a href="https://ignaciocastellanoestrella-tech.github.io/Privacy-Policy/privacy-policy-weather-station.html" target="_blank" rel="noopener">Politica de confidențialitate</a></li>
       <li><a href="https://ignaciocastellanoestrella-tech.github.io/manual-api-key/" target="_blank" rel="noopener">Ghid de configurare a cheii API</a></li>
       <li><a href="https://www.wunderground.com/" target="_blank" rel="noopener">Weather Underground</a></li>
+      <li><a href="https://www.ecowitt.net/" target="_blank" rel="noopener">Ecowitt</a></li>
       <li><a href="https://www.met.no/" target="_blank" rel="noopener">MET Norway</a></li>
       <li><a href="https://www.weather.gov/" target="_blank" rel="noopener">NOAA / National Weather Service</a></li>
       <li><a href="https://www.facebook.com/share/g/1DuundsTd5/" target="_blank" rel="noopener">Comunitate de utilizatori pe Facebook</a></li>
@@ -988,7 +1132,7 @@
 
     <!-- ═══════════════════ sr-RS ═══════════════════ -->
     <h2 id="sr-RS">Podrška (sr-RS)</h2>
-    <div class="card">WXStation Connect je aplikacija za Android i iOS (iPhone i iPad) za praćenje ličnih Weather Underground meteoroloških stanica (PWS): podaci u realnom vremenu, interaktivna mapa stanica, potpuna istorija i PDF izveštaji, interaktivni grafikoni, prognoza po satima i do 10 dana (MET Norway, NOAA/NWS u SAD sa zvaničnim upozorenjima i Weather Underground), kvalitet vazduha i polen, mesečeve mene i pomračenja Sunca i Meseca, namenski Režim Konzole, prilagodljiv ekran Trenutno, vidžeti na početnom ekranu, prilagodljive jedinice i 22 jezika. Razvio <strong>Castellano Software</strong>; nije povezana niti sponzorisana od strane Weather Underground / The Weather Company, MET Norway, NOAA / NWS, Open-Meteo ili OPALE · IMCCE.</div>
+    <div class="card">WXStation Connect je aplikacija za Android i iOS (iPhone i iPad) za praćenje ličnih Weather Underground (PWS) i Ecowitt (Froggit, Sainlogic, Fine Offset) meteoroloških stanica: podaci u realnom vremenu, interaktivna mapa stanica, potpuna istorija i PDF izveštaji, interaktivni grafikoni, prognoza po satima i do 10 dana (MET Norway, NOAA/NWS u SAD sa zvaničnim upozorenjima i Weather Underground), kvalitet vazduha i polen, mesečeve mene i pomračenja Sunca i Meseca, namenski Režim Konzole, prilagodljiv ekran Trenutno, vidžeti na početnom ekranu, prilagodljive jedinice i 22 jezika. Razvio <strong>Castellano Software</strong>; nije povezana niti sponzorisana od strane Weather Underground / The Weather Company, MET Norway, NOAA / NWS, Open-Meteo ili OPALE · IMCCE, Ecowitt / Fine Offset.</div>
     <h3>Kontakt</h3>
     <p>Imejl: <a href="mailto:castellanosoftware@outlook.com">castellanosoftware@outlook.com</a></p>
     <p>Navedite model uređaja, verziju sistema (iOS / Android), verziju aplikacije i kratak opis problema. Snimci ekrana pomažu.</p>
@@ -1009,6 +1153,14 @@
       <li><strong>iOS:</strong> vidžeti se osvežavaju po rasporedu sistema; upotrebite dugme za osvežavanje na vidžetu ili otvorite aplikaciju.</li>
       <li><strong>Android:</strong> dozvolite rad u pozadini i isključite ograničenja baterije za WXStation Connect.</li>
     </ul>
+    <h3>Kako da dodam Ecowitt, Froggit, Sainlogic ili Fine Offset stanice?</h3>
+    <p>Preuzmite <strong>Application Key</strong> i <strong>API Key</strong> na <strong>ecowitt.net → Member Center → API Key</strong> (<a href="https://ignaciocastellanoestrella-tech.github.io/manual-api-key/#ecowitt" target="_blank" rel="noopener">vodič za Ecowitt korak po korak</a>). Nalepite oba u WXStation Connect i dodirnite <strong>Pronađi moje stanice</strong> za automatsko otkrivanje jednim dodirom (dostupan je i ručni MAC / IMEI unos).</p>
+    <h3>Zašto Ecowitt zahteva lokaciju stanice?</h3>
+    <p>Ecowitt API u realnom vremenu ne uključuje koordinate. Lokacija je potrebna za ikonice vremena, prognozu, kvalitet vazduha, izlazak/zalazak sunca, mesečeve mene i pomračenja. Možete je potvrditi ili izabrati na mapi pri podešavanju ili u podešavanjima stanice.</p>
+    <h3>Dodatni Ecowitt senzori i intervali osvežavanja</h3>
+    <p>WXStation Connect prikazuje dodatne senzore vaše Ecowitt konzole: unutrašnji CO₂/PM2.5/PM10, <strong>WH41/WH43</strong> (lokalni PM2.5 uz Open-Meteo AQI), munje <strong>WH57</strong>, vlažnost zemljišta <strong>WH51/WH52</strong>, dodatne kanale <strong>WH31/WN34/WN35</strong> i curenje vode <strong>WH55</strong>. Ecowitt se osvežava na <strong>1–2 min</strong> (naspram minimuma od 5 min za Weather Underground).</p>
+    <h3>Vraćanje rezervne kopije: zašto moram ponovo da unesem ključeve?</h3>
+    <p>Uz šifrovano skladištenje <strong>Nivoa bezbednosti 2</strong> (Android Keystore AES-256-GCM i iOS Keychain + CryptoKit AES-GCM), API ključevi, Application Key i podaci vidžeta su šifrovani lokalno i isključeni iz cloud rezervnih kopija. Postojeće instalacije se tiho migriraju; posle vraćanja rezervne kopije unesite podatke jednom ponovo.</p>
     <h3>WXStation Pro (jednokratna kupovina)</h3>
     <p>WXStation Pro je <strong>doživotna jednokratna kupovina</strong> (bez pretplate). Pro otključava:</p>
     <ul>
@@ -1029,6 +1181,7 @@
       <li><a href="https://ignaciocastellanoestrella-tech.github.io/Privacy-Policy/privacy-policy-weather-station.html" target="_blank" rel="noopener">Politika privatnosti</a></li>
       <li><a href="https://ignaciocastellanoestrella-tech.github.io/manual-api-key/" target="_blank" rel="noopener">Vodič za podešavanje API ključa</a></li>
       <li><a href="https://www.wunderground.com/" target="_blank" rel="noopener">Weather Underground</a></li>
+      <li><a href="https://www.ecowitt.net/" target="_blank" rel="noopener">Ecowitt</a></li>
       <li><a href="https://www.met.no/" target="_blank" rel="noopener">MET Norway</a></li>
       <li><a href="https://www.weather.gov/" target="_blank" rel="noopener">NOAA / National Weather Service</a></li>
       <li><a href="https://www.facebook.com/share/g/1DuundsTd5/" target="_blank" rel="noopener">Korisnička zajednica na Facebooku</a></li>
@@ -1036,7 +1189,7 @@
 
     <!-- ═══════════════════ sl-SI ═══════════════════ -->
     <h2 id="sl-SI">Podpora (sl-SI)</h2>
-    <div class="card">WXStation Connect je aplikacija za Android in iOS (iPhone ter iPad) za osebne vremenske postaje Weather Underground (PWS): podatki v realnem času, interaktivni zemljevid za odkrivanje postaj, celotna zgodovina in poročila PDF, interaktivni grafi, urna in 10-dnevna napoved (MET Norway, NOAA/NWS v ZDA z uradnimi aktivnimi opozorili ter Weather Underground), kakovost zraka in cvetni prah, Lunina mena ter sončni/lunini mrki, namenski Način Konzole, prilagodljiv zaslon Trenutno, pripomočki na začetnem zaslonu, prilagodljive enote in 22 jezikov. Razvilo podjetje <strong>Castellano Software</strong>; aplikacija je neodvisna in ni povezana s podjetji ali storitvami Weather Underground / The Weather Company, MET Norway, NOAA / NWS, Open-Meteo ali OPALE · IMCCE, niti je te ne podpirajo ali sponzorirajo.</div>
+    <div class="card">WXStation Connect je aplikacija za Android in iOS (iPhone ter iPad) za osebne vremenske postaje Weather Underground (PWS) in Ecowitt (Froggit, Sainlogic, Fine Offset): podatki v realnem času, interaktivni zemljevid za odkrivanje postaj, celotna zgodovina in poročila PDF, interaktivni grafi, urna in 10-dnevna napoved (MET Norway, NOAA/NWS v ZDA z uradnimi aktivnimi opozorili ter Weather Underground), kakovost zraka in cvetni prah, Lunina mena ter sončni/lunini mrki, namenski Način Konzole, prilagodljiv zaslon Trenutno, pripomočki na začetnem zaslonu, prilagodljive enote in 22 jezikov. Razvilo podjetje <strong>Castellano Software</strong>; aplikacija je neodvisna in ni povezana s podjetji ali storitvami Weather Underground / The Weather Company, MET Norway, NOAA / NWS, Open-Meteo ali OPALE · IMCCE, Ecowitt / Fine Offset, niti je te ne podpirajo ali sponzorirajo.</div>
     <h3>Stik</h3>
     <p>E-pošta: <a href="mailto:castellanosoftware@outlook.com">castellanosoftware@outlook.com</a></p>
     <p>Prosimo, navedite model naprave, različico sistema (iOS / Android), različico aplikacije in kratek opis težave. Posnetki zaslona so v pomoč.</p>
@@ -1057,6 +1210,14 @@
       <li><strong>iOS:</strong> pripomočki se osvežujejo po urniku, ki ga nadzira sistem; uporabite gumb za osvežitev na pripomočku ali odprite aplikacijo.</li>
       <li><strong>Android:</strong> omogočite osveževanje v ozadju in onemogočite omejitve baterije za WXStation Connect; nekateri proizvajalci omejujejo opravila v ozadju.</li>
     </ul>
+    <h3>Kako dodam postaje Ecowitt, Froggit, Sainlogic ali Fine Offset?</h3>
+    <p>Pridobite <strong>Application Key</strong> in <strong>API Key</strong> na <strong>ecowitt.net → Member Center → API Key</strong> (<a href="https://ignaciocastellanoestrella-tech.github.io/manual-api-key/#ecowitt" target="_blank" rel="noopener">vodnik za Ecowitt po korakih</a>). Prilepite oba v WXStation Connect in tapnite <strong>Najdi moje postaje</strong> za samodejno odkrivanje z enim dotikom (na voljo je tudi ročni vnos MAC / IMEI).</p>
+    <h3>Zakaj Ecowitt zahteva lokacijo postaje?</h3>
+    <p>Ecowitt API v realnem času ne vključuje koordinat. Lokacija je potrebna za ikone vremena, napoved, kakovost zraka, sončni vzhod/zahod, lunine mene in mrke. Potrdite ali izberete jo na zemljevidu ob nastavitvi ali v nastavitvah postaje.</p>
+    <h3>Dodatni senzorji Ecowitt in intervali osveževanja</h3>
+    <p>WXStation Connect prikazuje dodatne senzorje vaše konzole Ecowitt: notranji CO₂/PM2.5/PM10, <strong>WH41/WH43</strong> (lokalni PM2.5 ob Open-Meteo AQI), strele <strong>WH57</strong>, vlago tal <strong>WH51/WH52</strong>, dodatne kanale <strong>WH31/WN34/WN35</strong> in izliv vode <strong>WH55</strong>. Ecowitt se osvežuje na <strong>1–2 min</strong> (v primerjavi z najmanj 5 min pri Weather Underground).</p>
+    <h3>Obnova varnostne kopije: zakaj moram znova vnesti ključe?</h3>
+    <p>S šifriranim shranjevanjem <strong>Ravni varnosti 2</strong> (Android Keystore AES-256-GCM in iOS Keychain + CryptoKit AES-GCM) so ključi API, Application Key in poverilnice pripomočkov šifrirani lokalno in izključeni iz oblačnih kopij. Obstoječe namestitve se tiho preselijo; po obnovitvi kopije vnesite podatke enkrat znova.</p>
     <h3>WXStation Pro (enkratni nakup)</h3>
     <p>WXStation Pro je <strong>enkratni doživljenjski nakup</strong> (brez naročnine). Pro odklene:</p>
     <ul>
@@ -1077,6 +1238,7 @@
       <li><a href="https://ignaciocastellanoestrella-tech.github.io/Privacy-Policy/privacy-policy-weather-station.html" target="_blank" rel="noopener">Politika zasebnosti</a></li>
       <li><a href="https://ignaciocastellanoestrella-tech.github.io/manual-api-key/" target="_blank" rel="noopener">Vodnik za nastavitev API ključa</a></li>
       <li><a href="https://www.wunderground.com/" target="_blank" rel="noopener">Weather Underground</a></li>
+      <li><a href="https://www.ecowitt.net/" target="_blank" rel="noopener">Ecowitt</a></li>
       <li><a href="https://www.met.no/" target="_blank" rel="noopener">MET Norway</a></li>
       <li><a href="https://www.weather.gov/" target="_blank" rel="noopener">NOAA / National Weather Service</a></li>
       <li><a href="https://www.facebook.com/share/g/1DuundsTd5/" target="_blank" rel="noopener">Skupnost uporabnikov na Facebooku</a></li>
@@ -1084,7 +1246,7 @@
 
     <!-- ═══════════════════ el-GR ═══════════════════ -->
     <h2 id="el-GR">Υποστήριξη (el-GR)</h2>
-    <div class="card">Το WXStation Connect είναι μια εφαρμογή για Android και iOS (iPhone &amp; iPad) για προσωπικούς μετεωρολογικούς σταθμούς Weather Underground (PWS): μετρήσεις σε πραγματικό χρόνο, διαδραστικός χάρτης εύρεσης σταθμών, πλήρες ιστορικό και αναφορές PDF, διαδραστικά γραφήματα, ωριαία και 10ήμερη πρόγνωση (MET Norway, NOAA/NWS στις ΗΠΑ με επίσημες ενεργές ειδοποιήσεις και Weather Underground), ποιότητα αέρα και γύρη, φάση Σελήνης και εκλείψεις Ηλίου/Σελήνης, αποκλειστική Λειτουργία Κονσόλας, προσαρμόσιμη οθόνη Τρέχον, widget αρχικής οθόνης, προσαρμόσιμες μονάδες και 22 γλώσσες. Αναπτύχθηκε από την <strong>Castellano Software</strong>· είναι ανεξάρτητη και δεν συνδέεται, δεν εγκρίνεται ούτε χορηγείται από τους Weather Underground / The Weather Company, MET Norway, NOAA / NWS, Open-Meteo ή OPALE · IMCCE.</div>
+    <div class="card">Το WXStation Connect είναι μια εφαρμογή για Android και iOS (iPhone &amp; iPad) για προσωπικούς μετεωρολογικούς σταθμούς Weather Underground (PWS) και Ecowitt (Froggit, Sainlogic, Fine Offset): μετρήσεις σε πραγματικό χρόνο, διαδραστικός χάρτης εύρεσης σταθμών, πλήρες ιστορικό και αναφορές PDF, διαδραστικά γραφήματα, ωριαία και 10ήμερη πρόγνωση (MET Norway, NOAA/NWS στις ΗΠΑ με επίσημες ενεργές ειδοποιήσεις και Weather Underground), ποιότητα αέρα και γύρη, φάση Σελήνης και εκλείψεις Ηλίου/Σελήνης, αποκλειστική Λειτουργία Κονσόλας, προσαρμόσιμη οθόνη Τρέχον, widget αρχικής οθόνης, προσαρμόσιμες μονάδες και 22 γλώσσες. Αναπτύχθηκε από την <strong>Castellano Software</strong>· είναι ανεξάρτητη και δεν συνδέεται, δεν εγκρίνεται ούτε χορηγείται από τους Weather Underground / The Weather Company, MET Norway, NOAA / NWS, Open-Meteo ή OPALE · IMCCE, Ecowitt / Fine Offset.</div>
     <h3>Επικοινωνία</h3>
     <p>Email: <a href="mailto:castellanosoftware@outlook.com">castellanosoftware@outlook.com</a></p>
     <p>Παρακαλούμε αναφέρετε το μοντέλο της συσκευής σας, την έκδοση του λειτουργικού συστήματος (iOS / Android), την έκδοση της εφαρμογής και μια σύντομη περιγραφή του προβλήματος. Τα στιγμιότυπα οθόνης βοηθούν.</p>
@@ -1105,6 +1267,14 @@
       <li><strong>iOS:</strong> τα widget ανανεώνονται βάσει χρονοδιαγράμματος που ελέγχεται από το σύστημα· χρησιμοποιήστε το κουμπί ανανέωσης στο widget ή ανοίξτε την εφαρμογή για άμεση ενημέρωση.</li>
       <li><strong>Android:</strong> ενεργοποιήστε την ανανέωση στο παρασκήνιο και απενεργοποιήστε τους περιορισμούς μπαταρίας για το WXStation Connect· ορισμένοι κατασκευαστές περιορίζουν τις εργασίες στο παρασκήνιο.</li>
     </ul>
+    <h3>Πώς προσθέτω σταθμούς Ecowitt, Froggit, Sainlogic ή Fine Offset;</h3>
+    <p>Αποκτήστε τα <strong>Application Key</strong> και <strong>API Key</strong> στο <strong>ecowitt.net → Member Center → API Key</strong> (<a href="https://ignaciocastellanoestrella-tech.github.io/manual-api-key/#ecowitt" target="_blank" rel="noopener">οδηγός Ecowitt βήμα προς βήμα</a>). Επικολλήστε και τα δύο στο WXStation Connect και πατήστε <strong>Εύρεση των σταθμών μου</strong> για αυτόματη εύρεση με 1 πάτημα (υπάρχει και χειροκίνητη επιλογή MAC / IMEI).</p>
+    <h3>Γιατί απαιτεί το Ecowitt τοποθεσία σταθμού;</h3>
+    <p>Το Ecowitt API πραγματικού χρόνου δεν περιλαμβάνει συντεταγμένες. Η τοποθεσία χρειάζεται για εικονίδια καιρού, πρόγνωση, ποιότητα αέρα, ανατολή/δύση ηλίου, φάσεις σελήνης και εκλείψεις. Μπορείτε να την ορίσετε στον χάρτη κατά τη ρύθμιση ή στις ρυθμίσεις σταθμού.</p>
+    <h3>Επιπλέον αισθητήρες Ecowitt και διαστήματα ανανέωσης</h3>
+    <p>Το WXStation Connect υποστηρίζει επιπλέον αισθητήρες της κονσόλας Ecowitt: εσωτερικό CO₂/PM2.5/PM10, <strong>WH41/WH43</strong> (τοπικό PM2.5 δίπλα στο Open-Meteo AQI), κεραυνούς <strong>WH57</strong>, υγρασία εδάφους <strong>WH51/WH52</strong>, επιπλέον κανάλια <strong>WH31/WN34/WN35</strong> και διαρροή νερού <strong>WH55</strong>. Οι σταθμοί Ecowitt ανανεώνονται κάθε <strong>1–2 λεπτά</strong> (έναντι ελάχιστου 5 λεπτών στο Weather Underground).</p>
+    <h3>Επαναφορά αντιγράφου ασφαλείας: γιατί πρέπει να ξαναβάλω τα κλειδιά;</h3>
+    <p>Με την κρυπτογραφημένη αποθήκευση <strong>Επιπέδου Ασφαλείας 2</strong> (Android Keystore AES-256-GCM και iOS Keychain + CryptoKit AES-GCM), τα κλειδιά API, τα Application Keys και τα στοιχεία widget κρυπτογραφούνται τοπικά και εξαιρούνται από αντίγραφα στο cloud. Οι υπάρχουσες εγκαταστάσεις μεταφέρονται αυτόματα· μετά από επαναφορά αντιγράφου εισαγάγετε τα στοιχεία μία φορά ξανά.</p>
     <h3>WXStation Pro (εφάπαξ αγορά)</h3>
     <p>Το WXStation Pro είναι μια <strong>εφάπαξ αγορά εφ’ όρου ζωής</strong> (χωρίς συνδρομή). Το Pro ξεκλειδώνει:</p>
     <ul>
@@ -1125,6 +1295,7 @@
       <li><a href="https://ignaciocastellanoestrella-tech.github.io/Privacy-Policy/privacy-policy-weather-station.html" target="_blank" rel="noopener">Πολιτική Απορρήτου</a></li>
       <li><a href="https://ignaciocastellanoestrella-tech.github.io/manual-api-key/" target="_blank" rel="noopener">Οδηγός ρύθμισης API key</a></li>
       <li><a href="https://www.wunderground.com/" target="_blank" rel="noopener">Weather Underground</a></li>
+      <li><a href="https://www.ecowitt.net/" target="_blank" rel="noopener">Ecowitt</a></li>
       <li><a href="https://www.met.no/" target="_blank" rel="noopener">MET Norway</a></li>
       <li><a href="https://www.weather.gov/" target="_blank" rel="noopener">NOAA / National Weather Service</a></li>
       <li><a href="https://www.facebook.com/share/g/1DuundsTd5/" target="_blank" rel="noopener">Κοινότητα χρηστών στο Facebook</a></li>
@@ -1132,7 +1303,7 @@
 
     <!-- ═══════════════════ fi-FI ═══════════════════ -->
     <h2 id="fi-FI">Tuki (fi-FI)</h2>
-    <div class="card">WXStation Connect on Android- ja iOS-sovellus (iPhone ja iPad) Weather Undergroundin omille sääasemille (PWS): reaaliaikaiset havainnot, interaktiivinen asemakartta, täysi historia ja PDF-raportit, vuorovaikutteiset kaaviot, tunti- ja 10 päivän ennusteet (MET Norway, NOAA/NWS Yhdysvalloissa virallisilla aktiivisilla varoituksilla sekä Weather Underground), ilmanlaatu ja siitepöly, kuun vaiheet sekä auringon- ja kuunpimennykset, oma Konsolitila, mukautettava Nykyinen-näkymä, aloitusnäytön widgetit, mukautettavat yksiköt ja 22 kieltä. Kehittäjä <strong>Castellano Software</strong>; itsenäinen sovellus, joka ei ole sidoksissa tahoihin Weather Underground / The Weather Company, MET Norway, NOAA / NWS, Open-Meteo tai OPALE · IMCCE eikä niiden suosittelema tai sponsoroima.</div>
+    <div class="card">WXStation Connect on Android- ja iOS-sovellus (iPhone ja iPad) Weather Undergroundin (PWS) ja Ecowittin (Froggit, Sainlogic, Fine Offset) omille sääasemille: reaaliaikaiset havainnot, interaktiivinen asemakartta, täysi historia ja PDF-raportit, vuorovaikutteiset kaaviot, tunti- ja 10 päivän ennusteet (MET Norway, NOAA/NWS Yhdysvalloissa virallisilla aktiivisilla varoituksilla sekä Weather Underground), ilmanlaatu ja siitepöly, kuun vaiheet sekä auringon- ja kuunpimennykset, oma Konsolitila, mukautettava Nykyinen-näkymä, aloitusnäytön widgetit, mukautettavat yksiköt ja 22 kieltä. Kehittäjä <strong>Castellano Software</strong>; itsenäinen sovellus, joka ei ole sidoksissa tahoihin Weather Underground / The Weather Company, MET Norway, NOAA / NWS, Open-Meteo tai OPALE · IMCCE, Ecowitt / Fine Offset eikä niiden suosittelema tai sponsoroima.</div>
     <h3>Yhteystiedot</h3>
     <p>Sähköposti: <a href="mailto:castellanosoftware@outlook.com">castellanosoftware@outlook.com</a></p>
     <p>Ilmoita laitteen malli, käyttöjärjestelmäversio (iOS / Android), sovelluksen versio ja lyhyt kuvaus ongelmasta. Kuvakaappaukset auttavat.</p>
@@ -1153,6 +1324,14 @@
       <li><strong>iOS:</strong> widgetit päivittyvät järjestelmän hallitsemalla aikataululla; käytä widgetin päivityspainiketta tai avaa sovellus pakottaaksesi päivityksen.</li>
       <li><strong>Android:</strong> ota taustapäivitys käyttöön ja poista akun rajoitukset käytöstä WXStation Connectille; jotkin valmistajat rajoittavat taustatehtäviä.</li>
     </ul>
+    <h3>Miten lisään Ecowitt-, Froggit-, Sainlogic- tai Fine Offset -asemia?</h3>
+    <p>Hae <strong>Application Key</strong> ja <strong>API Key</strong> osoitteesta <strong>ecowitt.net → Member Center → API Key</strong> (<a href="https://ignaciocastellanoestrella-tech.github.io/manual-api-key/#ecowitt" target="_blank" rel="noopener">vaiheittainen Ecowitt-opas</a>). Liitä molemmat WXStation Connectiin ja napauta <strong>Etsi asemani</strong> automaattista 1 napautuksen hakua varten (käytettävissä on myös manuaalinen MAC / IMEI -vaihtoehto).</p>
+    <h3>Miksi Ecowitt vaatii aseman sijainnin?</h3>
+    <p>Ecowittin reaaliaikainen API ei sisällä koordinaatteja. Sijainti tarvitaan sääkuvakkeisiin, ennusteeseen, ilmanlaatuun, auringonnousuun/-laskuun, kuun vaiheisiin ja pimennyksiin. Voit vahvistaa tai valita sen kartalta käyttöönotossa tai aseman asetuksissa.</p>
+    <h3>Ecowitt-lisäanturit ja päivitysvälit</h3>
+    <p>WXStation Connect näyttää Ecowitt-konsolisi lisäanturit: sisätilojen CO₂/PM2.5/PM10, <strong>WH41/WH43</strong> (paikallinen PM2.5 Open-Meteo AQI:n rinnalla), salamat <strong>WH57</strong>, maaperän kosteus <strong>WH51/WH52</strong>, lisäkanavat <strong>WH31/WN34/WN35</strong> ja vesivuoto <strong>WH55</strong>. Ecowitt päivittyy <strong>1–2 min</strong> välein (Weather Undergroundin 5 min vähimmäisrajan sijaan).</p>
+    <h3>Varmuuskopion palautus: miksi avaimet täytyy syöttää uudelleen?</h3>
+    <p><strong>Turvataso 2</strong> -salatun tallennuksen (Android Keystore AES-256-GCM ja iOS Keychain + CryptoKit AES-GCM) ansiosta API-avaimet, Application Keyt ja widgetien tiedot salataan paikallisesti ja jätetään pois pilvivarmuuskopioista. Aiemmat asennukset siirtyvät automaattisesti; palautuksen jälkeen syötä tiedot kerran uudelleen.</p>
     <h3>WXStation Pro (kertaostos)</h3>
     <p>WXStation Pro on <strong>elinikäinen kertaostos</strong> (ei tilausta). Pro avaa:</p>
     <ul>
@@ -1173,6 +1352,7 @@
       <li><a href="https://ignaciocastellanoestrella-tech.github.io/Privacy-Policy/privacy-policy-weather-station.html" target="_blank" rel="noopener">Tietosuojakäytäntö</a></li>
       <li><a href="https://ignaciocastellanoestrella-tech.github.io/manual-api-key/" target="_blank" rel="noopener">API-avaimen määritysopas</a></li>
       <li><a href="https://www.wunderground.com/" target="_blank" rel="noopener">Weather Underground</a></li>
+      <li><a href="https://www.ecowitt.net/" target="_blank" rel="noopener">Ecowitt</a></li>
       <li><a href="https://www.met.no/" target="_blank" rel="noopener">MET Norway</a></li>
       <li><a href="https://www.weather.gov/" target="_blank" rel="noopener">NOAA / National Weather Service</a></li>
       <li><a href="https://www.facebook.com/share/g/1DuundsTd5/" target="_blank" rel="noopener">Käyttäjäyhteisö Facebookissa</a></li>
@@ -1180,7 +1360,7 @@
 
     <!-- ═══════════════════ sk-SK ═══════════════════ -->
     <h2 id="sk-SK">Podpora (sk-SK)</h2>
-    <div class="card">WXStation Connect je aplikácia pre Android a iOS (iPhone a iPad) pre osobné meteorologické stanice Weather Underground (PWS): údaje v reálnom čase, interaktívna mapa staníc, kompletná história a PDF správy, interaktívne grafy, hodinová a 10-dňová predpoveď (MET Norway, NOAA/NWS v USA s oficiálnymi aktívnymi výstrahami a Weather Underground), kvalita ovzdušia a peľ, fáza Mesiaca a zatmenia Slnka/Mesiaca, vyhradený Režim konzoly, prispôsobiteľná obrazovka Aktuálne, widgety na plochu, prispôsobiteľné jednotky a 22 jazykov. Vyvinutá spoločnosťou <strong>Castellano Software</strong>; aplikácia je nezávislá a nie je prepojená, podporovaná ani sponzorovaná službami Weather Underground / The Weather Company, MET Norway, NOAA / NWS, Open-Meteo ani OPALE · IMCCE.</div>
+    <div class="card">WXStation Connect je aplikácia pre Android a iOS (iPhone a iPad) pre osobné meteorologické stanice Weather Underground (PWS) a Ecowitt (Froggit, Sainlogic, Fine Offset): údaje v reálnom čase, interaktívna mapa staníc, kompletná história a PDF správy, interaktívne grafy, hodinová a 10-dňová predpoveď (MET Norway, NOAA/NWS v USA s oficiálnymi aktívnymi výstrahami a Weather Underground), kvalita ovzdušia a peľ, fáza Mesiaca a zatmenia Slnka/Mesiaca, vyhradený Režim konzoly, prispôsobiteľná obrazovka Aktuálne, widgety na plochu, prispôsobiteľné jednotky a 22 jazykov. Vyvinutá spoločnosťou <strong>Castellano Software</strong>; aplikácia je nezávislá a nie je prepojená, podporovaná ani sponzorovaná službami Weather Underground / The Weather Company, MET Norway, NOAA / NWS, Open-Meteo ani OPALE · IMCCE, Ecowitt / Fine Offset.</div>
     <h3>Kontakt</h3>
     <p>E-mail: <a href="mailto:castellanosoftware@outlook.com">castellanosoftware@outlook.com</a></p>
     <p>Uveďte model zariadenia, verziu systému (iOS / Android), verziu aplikácie a stručný popis problému. Snímky obrazovky pomôžu.</p>
@@ -1201,6 +1381,14 @@
       <li><strong>iOS:</strong> widgety sa obnovujú podľa plánu riadeného systémom; použite tlačidlo obnovenia na widgete alebo otvorte aplikáciu na okamžitú aktualizáciu.</li>
       <li><strong>Android:</strong> povoľte aktualizáciu na pozadí a vypnite obmedzenia batérie pre WXStation Connect; niektorí výrobcovia obmedzujú úlohy na pozadí.</li>
     </ul>
+    <h3>Ako pridám stanice Ecowitt, Froggit, Sainlogic alebo Fine Offset?</h3>
+    <p>Získajte kľúče <strong>Application Key</strong> a <strong>API Key</strong> na <strong>ecowitt.net → Member Center → API Key</strong> (<a href="https://ignaciocastellanoestrella-tech.github.io/manual-api-key/#ecowitt" target="_blank" rel="noopener">návod pre Ecowitt krok za krokom</a>). Vložte oba do WXStation Connect a ťuknite na <strong>Nájsť moje stanice</strong> pre automatické nájdenie jedným ťuknutím (k dispozícii je aj manuálne zadanie MAC / IMEI).</p>
+    <h3>Prečo Ecowitt vyžaduje nastavenie polohy stanice?</h3>
+    <p>Rozhranie Ecowitt v reálnom čase neodosiela súradnice. Poloha je potrebná pre ikony počasia, predpoveď, kvalitu ovzdušia, východ/západ slnka, fázy Mesiaca a zatmenia. Môžete ju overiť alebo vybrať na mape pri nastavení alebo v nastaveniach stanice.</p>
+    <h3>Doplnkové snímače Ecowitt a intervaly obnovovania</h3>
+    <p>WXStation Connect podporuje ďalšie snímače vašej konzoly Ecowitt: vnútorné CO₂/PM2.5/PM10, <strong>WH41/WH43</strong> (lokálne PM2.5 popri Open-Meteo AQI), blesky <strong>WH57</strong>, vlhkosť pôdy <strong>WH51/WH52</strong>, extra kanály <strong>WH31/WN34/WN35</strong> a únik vody <strong>WH55</strong>. Ecowitt sa obnovuje každú <strong>1–2 min</strong> (oproti minimu 5 min pri Weather Underground).</p>
+    <h3>Obnova zo zálohy: prečo musím znova zadať kľúče?</h3>
+    <p>Vďaka šifrovanému úložisku <strong>Úrovne zabezpečenia 2</strong> (Android Keystore AES-256-GCM a iOS Keychain + CryptoKit AES-GCM) sú API kľúče, Application Key a údaje widgetov šifrované lokálne a vylúčené z cloudových záloh. Existujúce inštalácie migrujú automaticky; po obnove zo zálohy zadajte údaje raz znova.</p>
     <h3>WXStation Pro (jednorazový nákup)</h3>
     <p>WXStation Pro je <strong>doživotný jednorazový nákup</strong> (bez predplatného). Pro odomkne:</p>
     <ul>
@@ -1221,6 +1409,7 @@
       <li><a href="https://ignaciocastellanoestrella-tech.github.io/Privacy-Policy/privacy-policy-weather-station.html" target="_blank" rel="noopener">Zásady ochrany osobných údajov</a></li>
       <li><a href="https://ignaciocastellanoestrella-tech.github.io/manual-api-key/" target="_blank" rel="noopener">Sprievodca nastavením API kľúča</a></li>
       <li><a href="https://www.wunderground.com/" target="_blank" rel="noopener">Weather Underground</a></li>
+      <li><a href="https://www.ecowitt.net/" target="_blank" rel="noopener">Ecowitt</a></li>
       <li><a href="https://www.met.no/" target="_blank" rel="noopener">MET Norway</a></li>
       <li><a href="https://www.weather.gov/" target="_blank" rel="noopener">NOAA / National Weather Service</a></li>
       <li><a href="https://www.facebook.com/share/g/1DuundsTd5/" target="_blank" rel="noopener">Používateľská komunita na Facebooku</a></li>
@@ -1228,7 +1417,7 @@
 
     <!-- ═══════════════════ hr-HR ═══════════════════ -->
     <h2 id="hr-HR">Podrška (hr-HR)</h2>
-    <div class="card">WXStation Connect je aplikacija za Android i iOS (iPhone i iPad) za osobne meteorološke postaje Weather Underground (PWS): očitanja u stvarnom vremenu, interaktivna karta za otkrivanje postaja, potpuna povijest i PDF izvješća, interaktivni grafikoni, satna i 10-dnevna prognoza (MET Norway, NOAA/NWS u SAD-u sa službenim aktivnim upozorenjima i Weather Underground), kvaliteta zraka i pelud, Mjesečeve mijene te pomrčine Sunca i Mjeseca, namjenski Način Konzole, prilagodljiv zaslon Trenutno, widgeti za početni zaslon, prilagodljive jedinice i 22 jezika. Razvila tvrtka <strong>Castellano Software</strong>; aplikacija je neovisna te nije povezana, podržana niti sponzorirana od strane Weather Underground / The Weather Company, MET Norway, NOAA / NWS, Open-Meteo ili OPALE · IMCCE.</div>
+    <div class="card">WXStation Connect je aplikacija za Android i iOS (iPhone i iPad) za osobne meteorološke postaje Weather Underground (PWS) i Ecowitt (Froggit, Sainlogic, Fine Offset): očitanja u stvarnom vremenu, interaktivna karta za otkrivanje postaja, potpuna povijest i PDF izvješća, interaktivni grafikoni, satna i 10-dnevna prognoza (MET Norway, NOAA/NWS u SAD-u sa službenim aktivnim upozorenjima i Weather Underground), kvaliteta zraka i pelud, Mjesečeve mijene te pomrčine Sunca i Mjeseca, namjenski Način Konzole, prilagodljiv zaslon Trenutno, widgeti za početni zaslon, prilagodljive jedinice i 22 jezika. Razvila tvrtka <strong>Castellano Software</strong>; aplikacija je neovisna te nije povezana, podržana niti sponzorirana od strane Weather Underground / The Weather Company, MET Norway, NOAA / NWS, Open-Meteo ili OPALE · IMCCE, Ecowitt / Fine Offset.</div>
     <h3>Kontakt</h3>
     <p>E-pošta: <a href="mailto:castellanosoftware@outlook.com">castellanosoftware@outlook.com</a></p>
     <p>Molimo navedite model uređaja, verziju sustava (iOS / Android), verziju aplikacije i kratak opis problema. Snimke zaslona pomažu.</p>
@@ -1249,6 +1438,14 @@
       <li><strong>iOS:</strong> widgeti se osvježavaju prema rasporedu kojim upravlja sustav; upotrijebite gumb za osvježavanje na widgetu ili otvorite aplikaciju kako biste pokrenuli ažuriranje.</li>
       <li><strong>Android:</strong> omogućite osvježavanje u pozadini i isključite ograničenja baterije za WXStation Connect; neki proizvođači ograničavaju pozadinske zadatke.</li>
     </ul>
+    <h3>Kako dodati Ecowitt, Froggit, Sainlogic ili Fine Offset postaje?</h3>
+    <p>Preuzmite <strong>Application Key</strong> i <strong>API Key</strong> na <strong>ecowitt.net → Member Center → API Key</strong> (<a href="https://ignaciocastellanoestrella-tech.github.io/manual-api-key/#ecowitt" target="_blank" rel="noopener">vodič za Ecowitt korak po korak</a>). Zalijepite oba u WXStation Connect i dodirnite <strong>Pronađi moje postaje</strong> za automatsko otkrivanje jednim dodirom (dostupna je i ručna opcija MAC / IMEI).</p>
+    <h3>Zašto Ecowitt traži lokaciju postaje?</h3>
+    <p>Ecowitt API u stvarnom vremenu ne uključuje koordinate. Lokacija je potrebna za ikone vremena, prognozu, kvalitetu zraka, izlazak/zalazak sunca, mjesečeve mijene i pomrčine. Možete je potvrditi ili odabrati na karti pri postavljanju ili u postavkama postaje.</p>
+    <h3>Dodatni Ecowitt senzori i intervali osvježavanja</h3>
+    <p>WXStation Connect prikazuje dodatne senzore vaše Ecowitt konzole: unutarnji CO₂/PM2.5/PM10, <strong>WH41/WH43</strong> (lokalni PM2.5 uz Open-Meteo AQI), munje <strong>WH57</strong>, vlagu tla <strong>WH51/WH52</strong>, dodatne kanale <strong>WH31/WN34/WN35</strong> i curenje vode <strong>WH55</strong>. Ecowitt se osvježava svakih <strong>1–2 min</strong> (naspram minimuma od 5 min kod Weather Undergrounda).</p>
+    <h3>Vraćanje sigurnosne kopije: zašto moram ponovno unijeti ključeve?</h3>
+    <p>Uz šifriranu pohranu <strong>Razine sigurnosti 2</strong> (Android Keystore AES-256-GCM i iOS Keychain + CryptoKit AES-GCM), API ključevi, Application Key i podaci widgeta šifrirani su lokalno i isključeni iz sigurnosnih kopija u oblaku. Postojeće instalacije migriraju se automatski; nakon vraćanja sigurnosne kopije unesite ih jednom ponovno.</p>
     <h3>WXStation Pro (jednokratna kupnja)</h3>
     <p>WXStation Pro je <strong>jednokratna doživotna kupnja</strong> (bez pretplate). Pro otključava:</p>
     <ul>
@@ -1269,6 +1466,7 @@
       <li><a href="https://ignaciocastellanoestrella-tech.github.io/Privacy-Policy/privacy-policy-weather-station.html" target="_blank" rel="noopener">Pravila o privatnosti</a></li>
       <li><a href="https://ignaciocastellanoestrella-tech.github.io/manual-api-key/" target="_blank" rel="noopener">Vodič za postavljanje API ključa</a></li>
       <li><a href="https://www.wunderground.com/" target="_blank" rel="noopener">Weather Underground</a></li>
+      <li><a href="https://www.ecowitt.net/" target="_blank" rel="noopener">Ecowitt</a></li>
       <li><a href="https://www.met.no/" target="_blank" rel="noopener">MET Norway</a></li>
       <li><a href="https://www.weather.gov/" target="_blank" rel="noopener">NOAA / National Weather Service</a></li>
       <li><a href="https://www.facebook.com/share/g/1DuundsTd5/" target="_blank" rel="noopener">Korisnička zajednica na Facebooku</a></li>
